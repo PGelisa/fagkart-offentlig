@@ -31,8 +31,8 @@ Kartet samler ikke inn noe. Det en elev markerer i «Hva kan jeg?», blir liggen
 
 ## Gjenbruk og sitering
 
-- **Innhold** (`kart/` og `dist/GFG2.json`): Alle rettigheter er forbeholdt inntil videre. <!-- FYLL INN lisens når den er valgt, for eksempel CC BY 4.0 eller CC BY-SA 4.0. -->
-- **Kode** (`scripts/`, `viewer/`, `tests/` og `schema/`): MIT-lisens (se `LICENSE`).
+- **Innhold** (`kart/` og dataene som bygges fra det): © Elisabeth Engum, alle rettigheter forbeholdt. Se `LICENSE-innhold`.
+- **Kode** (`scripts/`, `viewer/`, `tests/`, `schema/` og `pakke.sh`): MIT-lisens (se `LICENSE`). Logoene til «PGelisa på tur» i `viewer/src/pgelisa/logo/` har ikke MIT-lisensen. De er © Elisabeth Engum, alle rettigheter forbeholdt.
 - **Læreplantekst** (`kjelder/`): Teksten kommer fra Utdanningsdirektoratet. Læreplanene er fastsatt som forskrift og er ikke vernet av opphavsrett (åndsverkloven § 14), men oppgi kilden.
 
 Slik kan du sitere kartet.

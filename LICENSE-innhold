@@ -1,0 +1,27 @@
+Innholdet i «Jordens puls – fagkart for Geofag 2»
+
+Copyright (c) 2026 Elisabeth Engum. Alle rettigheter forbeholdt.
+
+Dette gjelder innholdet i fagkartet: tekstene, eksemplene, misforståelsene,
+nodene, koblingene og løypene i mappen kart/, og det som bygges fra dem
+(dist/GFG2.json, dist/GFG2.endringar.json, dist/GFG2.layout.json og
+innholdet i dist/GFG2.html). Du kan bruke kartet i undervisning ved å
+lenke til det eller åpne det, men ikke kopiere, endre eller dele innholdet
+videre uten tillatelse. Lisensen kan bli åpnere senere.
+
+Unntak:
+
+- Kode: skriptene, skjemaene, testene og visningen (scripts/, schema/,
+  tests/, viewer/ og pakke.sh) har MIT-lisensen i filen LICENSE.
+  Logoene i viewer/src/pgelisa/logo/ har likevel ikke MIT-lisensen, se nedenfor.
+- Læreplantekst: teksten i kjelder/ og kompetansemålene i kart/GFG2/meta.yaml
+  kommer fra Utdanningsdirektoratet. Læreplanene er fastsatt som forskrift og
+  er ikke vernet av opphavsrett (åndsverkloven § 14). Oppgi kilden.
+- Logoene til «PGelisa på tur» i viewer/src/pgelisa/logo/ er
+  © Elisabeth Engum, alle rettigheter forbeholdt. De har ikke MIT-lisensen.
+- Fontene i viewer/src/pgelisa/fonts/ og fontene og bibliotekene som bygges
+  inn i kartfila, har egne lisenser (SIL Open Font License 1.1 og MIT).
+  Merknadene står øverst i dist/GFG2.html.
+
+Spørsmål om bruk kan sendes som en issue i
+https://github.com/PGelisa/fagkart-offentlig
