@@ -1,0 +1,379 @@
+# Del IV
+klynge: havet-og-kryosfaeren
+namn: Havet og kryosfæren
+farge: "#57979E"   # bølgeturkis, fargen til delen i Jordens puls
+nodar:
+
+  # ---- Havets egenskaper og sirkulasjon ----
+
+  - id: lagdeling-havet
+    type: omgrep
+    nivaa: 1
+    namn: "Temperatur, salinitet, vannmasser og lagdeling i havet"
+    km: [km03]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: delvis, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for hvordan temperatur og salinitet bestemmer tettheten i
+      sjøvann, og hvordan havet blir lagdelt med blandingslag, sprangsjikt (termoklin, haloklin,
+      pyknoklin) og dypvann. Havet er stabilt så lenge tettheten øker nedover. Saliniteten styres
+      av fordampning minus nedbør, og vannmasser kan spores med temperatur og salinitet.
+    tekst_elev: >-
+      Havet er delt i lag. Øverst ligger et blandingslag som vind og bølger rører rundt, under det et
+      sprangsjikt der vannet endrer seg raskt, og nederst kaldt dypvann. Temperaturen og saliniteten
+      avgjør tettheten til vannet.
+    doeme: >-
+      Ved Ytre Utsira ligger et varmt blandingslag på 15 til 16 °C over en skarp termoklin mellom
+      omtrent 20 og 50 m om sommeren. I mars er det ikke noe sprangsjikt i temperaturen, men det ferske
+      kystvannet ligger likevel stabilt over det saltere atlanterhavsvannet.
+    misoppfatning: >-
+      Mange tror at kaldt vann alltid har høyest tetthet. Polhavet er kaldere enn Norskehavet i
+      overflaten, men har likevel lavere tetthet, fordi det er ferskere.
+    byggjer_paa: [tetthet-luft-sjovann]
+
+  - id: vinddrevne-strommer
+    type: forklaring
+    nivaa: 1
+    namn: "Vinddrevne havstrømmer og gyrer"
+    km: [km03, km01]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eleven skal kunne forklare gyrene ved at passatvinden og vestavinden gir en ekmantransport
+      inn mot midten av havet, slik at havoverflaten blir en svak haug, og at strømmen går rundt
+      haugen når trykkgradientkraften og corioliskraften er i balanse. Eleven skal forklare
+      vestlig intensivering med ord og skille Golfstrømmen fra Den nordatlantiske strømmen.
+    tekst_elev: >-
+      Vinden skyver overflatevannet inn mot midten av havet, så havoverflaten blir en svak haug. Vannet
+      går rundt haugen i en stor ring, en gyre, med klokken på den nordlige halvkulen.
+    doeme: >-
+      Midt i Nord-Atlanteren står havoverflaten omtrent 1 m høyere enn ute ved kanten. På vestsiden av
+      haugen går Golfstrømmen 1 til 1,5 m/s nær Florida, mens Kanaristrømmen på østsiden er flere hundre
+      kilometer bred og mye langsommere.
+    misoppfatning: >-
+      Mange tror at vannet renner ned fra haugen mot kysten, slik vann renner ned en bakke. Corioliskraften
+      bøyer vannet av til det går langs haugen, så strømmen går rundt haugen og ikke ned den.
+    byggjer_paa: [ekmantransport, vindbeltene, geostrofisk-balanse]
+
+  - id: termohalin-sirkulasjon
+    type: forklaring
+    nivaa: 1
+    namn: "Termohalin sirkulasjon og den atlantiske omveltningssirkulasjonen"
+    km: [km03, km01]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for at tetthetsforskjeller driver strømmene i dypet, og at
+      dypvann dannes om vinteren noen få steder i Nord-Atlanteren og rundt Antarktis. Den
+      atlantiske omveltningssirkulasjonen (AMOC) frakter varmt vann nordover nær overflaten og
+      kaldt vann sørover i dypet. Termohalin sier hva som driver, mens omveltningen er
+      strømmønsteret, som også vinden i Sørishavet holder i gang.
+    tekst_elev: >-
+      Vann som blir kaldt og salt, får høy tetthet og synker. I Atlanterhavet strømmer varmt vann
+      nordover nær overflaten, synker i nord og strømmer sørover i dypet. Det kalles den atlantiske
+      omveltningssirkulasjonen.
+    doeme: >-
+      Ved 26° N har forskerne målt omveltningssirkulasjonen siden 2004. I middel strømmer det 17,1 Sv,
+      altså 17,1 millioner m³ vann i sekundet, nordover i de øverste omtrent 1000 m. Vinteren
+      2009–2010 var den omtrent 30 % svakere enn i årene før.
+    misoppfatning: >-
+      Mange tror at Golfstrømmen og omveltningssirkulasjonen er det samme. Golfstrømmen går langs
+      Nord-Amerika og drives mest av vinden, så den ville fortsatt gått om omveltningssirkulasjonen
+      stoppet.
+    byggjer_paa: [lagdeling-havet]
+    forvekslast_med: [vinddrevne-strommer]
+
+  - id: havstrommer-norge
+    type: forklaring
+    nivaa: 2
+    namn: "Havstrømmene utenfor Norge"
+    km: [km03]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for Den norske atlanterhavsstrømmen, med varmt og salt
+      atlanterhavsvann langs eggakanten, og Den norske kyststrømmen, med ferskere kystvann som en
+      kile nærmest land. Strømmene følger dybdekotene, og kyststrømmen er en geostrofisk strøm med
+      land på høyre side. Eleven skal kunne lese et snitt som Svinøysnittet med kystvann,
+      atlanterhavsvann og dypvann.
+    tekst_elev: >-
+      Utenfor kysten vår går to strømmer nordover side om side. Ytterst går Den norske
+      atlanterhavsstrømmen med varmt og salt vann, og nærmest land går Den norske kyststrømmen med
+      ferskere og lettere vann.
+    doeme: >-
+      Mellom Færøyene og Shetland holder atlanterhavsvannet omtrent 8 °C og har en salinitet på 35,4 g/kg.
+      Kystvannet har 31 til 34 g/kg etter Lindesnes, og transporten i kyststrømmen øker fra 0,4 Sv
+      (millioner m³ i sekundet) ved Lindesnes til 1,8 Sv ved Tromsøflaket, fordi atlanterhavsvann blandes
+      inn.
+    misoppfatning: >-
+      Mange tror at varmere atlanterhavsvann betyr at det strømmer mer vann inn i Norskehavet. En
+      temperaturserie viser bare hvor varmt vannet er. Hvor mye som strømmer, må måles som volumtransport
+      i et snitt.
+    byggjer_paa: [vinddrevne-strommer, termohalin-sirkulasjon]
+
+  - id: bolger-tidevann
+    type: forklaring
+    nivaa: 2
+    namn: "Bølger og tidevann"
+    km: [km09, km11]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal kunne forklare at bølgehøyden avhenger av vindstyrke, strøklengde og varighet,
+      bruke signifikant bølgehøyde, skille vindsjø og dønning og forklare at bølger flytter
+      energi, ikke vann, med $E \propto H^2$. Tidevannet skyldes forskjellen i tiltrekningen fra
+      månen og solen og gir springflo og nippflo. Stoffet er grunnlaget for bølgekraft,
+      tidevannskraft og stormflo.
+    tekst_elev: >-
+      Vinden lager bølger, og jo sterkere og lenger den blåser over åpent hav, desto høyere blir de.
+      Bølgene flytter energi, ikke vann. Tidevannet kommer av at månen og solen trekker ulikt i jorden,
+      og gir to høyvann i døgnet.
+    doeme: >-
+      Under ekstremværet Amy i oktober 2025 var den signifikante bølgehøyden over 10 m vest for Stad. Ved
+      middels springflo er forskjellen mellom høyvann og lavvann omtrent 120 cm i Bergen, men bare 24 cm
+      i Mandal, nær det amfidromiske punktet vest for Egersund.
+    misoppfatning: >-
+      Mange tror at vannet flytter seg med bølgen. Vannpartiklene går i nesten lukkede baner, så en
+      flytende ball vugger opp og ned og blir nesten liggende der den var.
+    byggjer_paa: [kraft-og-bevegelse, proporsjonalitet-funksjoner]
+
+  # ---- Hav og atmosfære i samspill ----
+
+  - id: varmeutveksling-hav
+    type: forklaring
+    nivaa: 2
+    namn: "Havet som varmelager og utvekslingen med atmosfæren"
+    km: [km01]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for at havet lagrer mye mer varme enn atmosfæren, og at havet
+      gir energi til luften som langbølget stråling, latent varmefluks og følbar varmefluks.
+      Varmetapet er størst der kald og tørr luft blåser over varmt vann. Fordampning og nedbør
+      endrer saliniteten, og i tropene bestemmer havtemperaturen hvor luften stiger.
+    tekst_elev: >-
+      Havet lagrer mye varme og gir den fra seg til luften, mest ved at vann fordamper og tar med seg
+      latent varme. Vestavinden bringer den varme og fuktige luften inn over land.
+    doeme: >-
+      Norskehavet gir fra seg omtrent 100 W/m² til luften. Det er varmen Den norske atlanterhavsstrømmen
+      fører nordover, og når vestavinden tar luften inn over land, får vi milde og våte vintre.
+    misoppfatning: >-
+      Mange tror at havstrømmen varmer landet direkte. Varmen når land fordi havet først gir den til
+      luften, og vestavinden bringer luften inn over land.
+    byggjer_paa: [latent-varme, lagdeling-havet]
+
+  - id: enso
+    type: forklaring
+    nivaa: 1
+    namn: "El Niño og sørlig oscillasjon"
+    km: [km01, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for Walkersirkulasjonen og den hellende termoklinen i det
+      tropiske Stillehavet, og forklare El Niño og La Niña som en positiv tilbakekobling der
+      passatvinden og havtemperaturen styrer hverandre. Eleven skal kjenne Niño 3.4-indeksen og
+      den sørlige oscillasjonsindeksen (SOI), vite at El Niño og den sørlige oscillasjonen er to
+      sider av ENSO, og gi eksempler på virkninger rundt jorden.
+    tekst_elev: >-
+      Noen år blir passatvinden over Stillehavet svakere, og varmt vann glir østover mot Sør-Amerika.
+      Det kalles El Niño. Havet og vinden forsterker hverandre, og været endrer seg langt unna.
+    doeme: >-
+      Er havet i Niño 3.4-området mer enn 0,5 °C varmere enn normalt i flere måneder, regnes det som El
+      Niño. Høsten 2026 var Niño 3.4 over 2,5 °C, like mye som i 2015–16, og både 2016 og 2024 ble
+      rekordvarme år etter en El Niño.
+    misoppfatning: >-
+      Mange tror at El Niño bare er varmt vann utenfor Peru, eller at solen varmer havet mer. El Niño er
+      en kobling der svakere passatvind gir varmere hav i øst, mindre trykkforskjell og enda svakere
+      passatvind.
+    byggjer_paa: [oppvelling, vindbeltene, tilbakekobling, lagdeling-havet]
+
+  - id: nao-telekobling
+    type: forklaring
+    nivaa: 2
+    namn: "Den nordatlantiske oscillasjonen og telekobling"
+    km: [km01, km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for den nordatlantiske oscillasjonen (NAO) som en svingning i
+      trykkforskjellen mellom Islandslavtrykket og Asorhøytrykket, og hvordan positiv og negativ
+      fase endrer vestavinden, lavtrykksbanene og vinterværet i Norge. NAO er i hovedsak indre
+      variasjon i atmosfæren. Telekobling er en sammenheng mellom vær eller klima på steder langt
+      fra hverandre, og ENSO og NAO er to ulike typer.
+    tekst_elev: >-
+      Den nordatlantiske oscillasjonen (NAO) er en vippe i lufttrykket mellom Island og Asorene. Er
+      forskjellen stor, blåser vestavinden sterkt, og Vestlandet får milde og våte vintre. Er den
+      liten, kan vinteren bli kald og tørr.
+    doeme: >-
+      Fra 1958 til 2026 er korrelasjonen mellom NAO-indeksen om vinteren og vinternedbøren i Bergen 0,77.
+      Vinteren 2020, med positiv NAO, fikk Bergen 1603 mm, mens vinteren 2010, med NAO på minus 1,9, fikk
+      bare 405 mm.
+    misoppfatning: >-
+      Mange tror at El Niño gir mildere eller våtere vintre i Norge. Været vårt påvirkes nesten ikke
+      direkte av El Niño, og om vinteren betyr NAO mye mer.
+    byggjer_paa: [vindbeltene, lufttrykk, ekstratropisk-lavtrykk]
+    forvekslast_med: [enso]
+
+  - id: havet-karbonlager
+    type: forklaring
+    nivaa: 2
+    namn: "Havet som karbonlager og havforsuring"
+    km: [km01, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal med ord kunne gjøre rede for at partialtrykket i luften og vannet avgjør hvilken
+      vei CO₂ går, at kaldt vann kan løse mer CO₂, og at havet tar opp omtrent en firedel av de
+      menneskeskapte utslippene. Løselighetspumpen, den biologiske pumpen, karbonatbufferen og
+      havforsuring forklares uten reaksjonslikninger og pH-regning, og eleven skal vite hvorfor
+      opptaket kan bli mindre effektivt.
+    tekst_elev: >-
+      Havet tar opp omtrent en firedel av CO₂-utslippene våre. Kaldt vann som synker, og plankton som dør
+      og synker, frakter karbon ned i dypet. Når havet tar opp CO₂, blir det surere.
+    doeme: >-
+      Siden rundt år 1800 har pH i havoverflaten sunket med omtrent 0,1, og den er nå omtrent 8,1. Havet
+      er altså fortsatt basisk, men mindre basisk enn før.
+    misoppfatning: >-
+      Mange tror at havet tar opp CO₂ overalt. Ved ekvator i Stillehavet velles CO₂-rikt vann opp og
+      blir varmet, så der gir havet CO₂ til luften.
+    byggjer_paa: [karbon-i-naturen, termohalin-sirkulasjon]
+
+  # ---- Kryosfæren ----
+
+  - id: kryosfaerens-deler
+    type: omgrep
+    nivaa: 2
+    namn: "Snø, havis, isbreer, innlandsis og permafrost"
+    km: [km01]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for de fem delene av kryosfæren (sesongsnø, havis, isbreer,
+      innlandsiser og permafrost), hvor lenge vannet blir værende i hver, og de tre måtene de
+      påvirker klimaet på, med høy albedo, vann som kan heve havnivået, og isolasjon. Permafrost
+      er en tilstand i bakken, ikke en type is, og har et aktivt lag over seg.
+    tekst_elev: >-
+      Kryosfæren er alt det frosne vannet på jorden og all frossen bakke. Snø og is reflekterer sollys,
+      binder vann og isolerer. Bare is på land hever havnivået når den smelter.
+    doeme: >-
+      På Janssonhaugen på Svalbard har temperaturen i bakken vært målt siden 1998. De første årene tinte
+      det aktive laget omtrent 1,6 m ned, og i 2025 og 2026 tinte det over 2,3 m ned.
+    misoppfatning: >-
+      Mange tror at permafrost er is i bakken, og at mer snø gir mer permafrost. Permafrost er bakke som
+      holder 0 °C eller lavere i minst to år, med eller uten is, og et tykt snødekke isolerer og gir ofte
+      mindre permafrost.
+    byggjer_paa: [jordsystemene]
+
+  - id: massebalanse
+    type: omgrep
+    nivaa: 1
+    namn: "Massebalanse og bevegelse i isbreer"
+    km: [km01, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: delvis, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for massebalansen som summen av vinterbalansen og
+      sommerbalansen, med akkumulasjonsområde, ablasjonsområde og likevektslinje, og regne med
+      meter vannekvivalent. Isen strømmer nedover ved deformasjon og gliding, og fronten svarer
+      senere enn massebalansen. Eleven skal kunne tolke målingene fra NVE, der både oppvarmingen
+      og NAO spiller inn.
+    tekst_elev: >-
+      En isbre er som en bankkonto. Snøen om vinteren kommer inn, og smeltingen om sommeren går ut. Kommer
+      det inn mer enn det går ut i løpet av et år, vokser breen.
+    doeme: >-
+      I 2026 målte NVE fronten på 39 breer fra Finnmark til Vestland. Alle hadde smeltet tilbake, i
+      gjennomsnitt 24 m på ett år og 227 m de siste ti årene.
+    misoppfatning: >-
+      Mange tror at en bre som vokser, viser at klimaet ikke blir varmere. Ålfotbreen la på seg 11 m
+      vannekvivalent fra 1989 til 1995 fordi vintre med positiv NAO ga mye snø, men har mistet 27 m siden
+      2000.
+    byggjer_paa: [kryosfaerens-deler]
+
+  - id: havis
+    type: forklaring
+    nivaa: 1
+    namn: "Havis, albedo og havsirkulasjon"
+    km: [km01]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal kunne forklare at sjøvann fryser ved nesten minus 2 °C, at saltet presses ut og
+      gjør vannet under saltere, så det får høyere tetthet, og at havisen har albedo 0,5 til 0,7
+      mot omtrent 0,06 for åpent hav. Havisen isolerer havet fra luften, og smelting gir ferskere
+      og mer lagdelt overflatevann. Eleven skal kunne lese tidsserier for utbredelse og volum i
+      Arktis og Antarktis.
+    tekst_elev: >-
+      Havis er frosset sjøvann. Den reflekterer mye mer sollys enn åpent hav og ligger som et lokk mellom
+      havet og luften. Når den fryser, blir vannet under saltere og får høyere tetthet.
+    doeme: >-
+      Fra tiåret 1979–1988 til tiåret 2016–2025 minket havisutbredelsen i Arktis i september med 35 %,
+      mens volumet minket med 70 %, fordi isen også er blitt tynnere.
+    misoppfatning: >-
+      Mange tror at albedoen til havisen betyr mest om vinteren, når det er mest is. Da er det mørkt i
+      Arktis. Albedoen betyr mest fra mai til juli, når solen står høyt.
+    byggjer_paa: [kryosfaerens-deler, albedo, termohalin-sirkulasjon]
+
+  - id: isbremmer
+    type: forklaring
+    nivaa: 2
+    namn: "Isbremmer og marine innlandsiser"
+    km: [km01, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for at Grønland mister is ved smelting på overflaten og
+      kalving, mens Antarktis mister is der isen møter havet. Isbremmer flyter og hever ikke
+      havnivået selv, men bremser isen bak. En marin innlandsis ligger på havbunn under havnivået,
+      og når grunnstøtingslinjen trekker seg innover på havbunn som blir dypere, kan
+      tilbaketrekningen forsterke seg selv.
+    tekst_elev: >-
+      En isbrem er en flytende plate av is som henger sammen med isen på land. Den hever ikke havnivået
+      når den smelter, men den bremser isen bak, omtrent som en kork i en flaske.
+    doeme: >-
+      Fra 1992 til 2020 mistet Vest-Antarktis i gjennomsnitt 82 milliarder tonn is i året, mest i
+      Amundsenhavet der Thwaitesbreen ender, mens Øst-Antarktis var nesten i balanse.
+    misoppfatning: >-
+      Mange tror at havnivået stiger mye når isbremmene i Antarktis brekker opp. Isbremmene flyter
+      allerede. Det er isen på land bak dem som hever havnivået når den strømmer raskere ut i havet.
+    byggjer_paa: [massebalanse]
+    forvekslast_med: [havis]
+
+  - id: kryosfaere-tilbakekobling
+    type: forklaring
+    nivaa: 2
+    namn: "Tilbakekoblinger i kryosfæren"
+    km: [km01, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal kunne gjøre rede for is-albedo-tilbakekoblingen, arktisk forsterkning,
+      permafrostens karbontilbakekobling, høyden til en innlandsis og ustabiliteten i marine
+      innlandsiser, og finne fortegnet ved å telle minustegn i en sløyfe. Eleven skal også kjenne
+      negative tilbakekoblinger, som at tynn havis vokser raskere om vinteren.
+    tekst_elev: >-
+      I kryosfæren finnes mange sløyfer der oppvarming gir mer smelting, som igjen gir mer oppvarming.
+      Når snø og is smelter, tar mørk mark og mørkt hav opp mer sollys, og tinende permafrost slipper ut
+      CO₂ og metan.
+    doeme: >-
+      Beste estimat fra FNs klimapanel er at permafrosten slipper ut omtrent 18 milliarder tonn karbon per
+      grad global oppvarming fram mot 2100, med et usikkerhetsintervall fra 3 til 41 milliarder tonn.
+      Det er omtrent like mye som to års fossile utslipp.
+    misoppfatning: >-
+      Mange tror at tapet av havis i Arktis er et strålingspådriv. Det er en tilbakekobling, fordi isen
+      smelter som en følge av oppvarmingen og så forsterker den.
+    byggjer_paa: [havis, tilbakekobling, isbremmer]

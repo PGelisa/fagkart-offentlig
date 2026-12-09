@@ -1,0 +1,5 @@
+# Versjonslogg, nyeste først. Øverste versjon skal være lik versjon i meta.yaml (lint sjekker det).
+endringar:
+  - versjon: "2026.1"
+    dato: 2026-12-09
+    samandrag: Første utkast til fagkartet, med de samme åtte delene som Jordens puls, 2. utgave.

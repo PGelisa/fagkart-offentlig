@@ -1,0 +1,362 @@
+# Del VI
+klynge: klimaet
+namn: Klimaet
+farge: "#C65F37"   # brent oransje, fargen til delen i Jordens puls
+nodar:
+
+  # ---- Klimasystemet i tid og rom ----
+
+  - id: vaer-og-klima
+    type: omgrep
+    nivaa: 1
+    namn: "Vær, klima, klimanormaler og klimasoner"
+    km: [km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Klimasystemet er atmosfæren, havet, kryosfæren, landoverflaten og biosfæren med
+      vekselvirkningene mellom dem. Klima er gjennomsnittet og variasjonen i været over lang tid,
+      beskrevet med normaler over 30 år (nå 1991–2020, oppdatert hvert tiende år). Klimaet på et
+      sted styres av breddegrad, avstand til havet, havstrømmer, vindretning, høyde og fjell.
+      Eleven skal kunne lese klimadiagram og bruke Köppens klimasoner.
+    tekst_elev: >-
+      Været er det du opplever i dag og de neste dagene, og klimaet er været over mange år. En klimanormal er
+      gjennomsnittet over 30 år. Klimaet på et sted avhenger av breddegraden, havet, vinden og fjellene.
+    doeme: >-
+      Bergen og Karasjok har nesten like varme somre, 15,0 og 13,7 °C i den varmeste måneden. Men
+      årsamplituden er 13 °C i Bergen og 27 °C i Karasjok, og i seNorge-ruten for Bergen er årsnedbøren
+      2688 mm mot 462 mm i Karasjok. Bergen har maritimt og Karasjok kontinentalt klima.
+    misoppfatning: >-
+      Mange tror at normalen er det været vi skal vente oss, og at alt som avviker fra den, er unormalt.
+      Normalen er et gjennomsnitt. På Blindern var julinormalen 16,5 °C, men omtrent hvert 20. år var juli
+      over 18,5 °C, og det er fortsatt en del av klimaet.
+    byggjer_paa: [grafer-og-statistikk]
+
+  - id: naturlig-variasjon
+    type: forklaring
+    nivaa: 1
+    namn: "Naturlig klimavariasjon fra år til årtusener"
+    km: [km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Naturlig klimavariasjon kommer av ytre pådriv (solen, vulkanutbrudd, jordbanen,
+      platetektonikk) og indre variasjon (El Niño og La Niña, NAO, havsirkulasjonen). Årsakene
+      virker på svært ulike tidsskalaer, fra 1 til 3 år for et vulkanutbrudd til millioner av år
+      for platetektonikken. Det gjør det mulig å skille dem fra hverandre og fra den
+      menneskeskapte oppvarmingen, som variasjonen ligger oppå.
+    tekst_elev: >-
+      Klimaet varierer av seg selv, for eksempel med El Niño, og fordi solen, vulkanene og jordbanen endrer
+      seg. Hver årsak virker på sin egen tidsskala, fra et par år til millioner av år.
+    doeme: >-
+      Pinatubo på Filippinene sendte i juni 1991 kanskje 20 millioner tonn svoveldioksid opp i atmosfæren,
+      og det ble målbart kaldere i flere år etterpå. Solinnstrålingen varierer med omtrent 0,1 % gjennom en
+      solflekksyklus på 11 år og har ikke økt siden målingene fra satellitt startet i 1978.
+    misoppfatning: >-
+      Mange tror at El Niño gjør jorden varmere, fordi de varmeste årene, som 1998, 2016 og 2024, kommer etter
+      store El Niño. El Niño tilfører ikke ny energi. Varmen flyttes i hovedsak fra havet til atmosfæren i
+      et år eller to.
+    byggjer_paa: [enso, stralingspadriv, tidsskalaer, platetektonikk-vulkanisme]
+
+  - id: karbonkretslopet
+    type: forklaring
+    nivaa: 1
+    namn: "Det raske og det langsomme karbonkretsløpet"
+    km: [km06, km01]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal skille mellom lagre, målt i milliarder tonn karbon (GtC), og flukser (GtC per
+      år), kilder og sluk. De naturlige fluksene er store, men nesten i balanse, mens utslippene
+      går én vei. I 2010–2019 ble 46 % av utslippene i atmosfæren, landjorden tok 31 % og havet 23
+      %. Svakere sluk er en positiv tilbakekobling. Det langsomme kretsløpet med vulkaner og
+      forvitring er en termostat som bruker hundre tusen år eller mer.
+    tekst_elev: >-
+      Karbon flytter seg hele tiden mellom luften, havet, plantene og jorden. Utslippene våre er små i
+      forhold til de naturlige strømmene, men de kommer i tillegg hvert år, så CO₂ i luften stiger.
+    doeme: >-
+      Fotosyntesen på land tar opp over 100 GtC hvert år, og respirasjon og nedbrytning gir nesten like mye
+      tilbake. I 2010–2019 slapp vi ut 10,9 GtC per år, og 5,1 GtC ble i atmosfæren. CO₂ stiger med omtrent
+      2,5 ppm i året både ved Zeppelin på Svalbard, på Mauna Loa og ved Sydpolen.
+    misoppfatning: >-
+      Mange tror at CO₂ forsvinner fra atmosfæren etter noen få år, fordi hvert molekyl bare blir der i noen
+      år. Molekylene byttes ut med karbon fra planter og hav, men den ekstra mengden blir. Etter tusen år er
+      en del av den fortsatt i atmosfæren.
+    byggjer_paa: [karbon-i-naturen, havet-karbonlager]
+
+  - id: klimafolsomhet
+    type: omgrep
+    nivaa: 1
+    namn: "Klimafølsomhet"
+    km: [km06]
+    kjerneelement: [jordsystemer, modellering]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Klimafølsomhet er oppvarmingen ved dobling av CO₂ etter at klimasystemet har nådd ny
+      balanse. Beste estimat er 3 °C, med et sannsynlig usikkerhetsintervall fra 2,5 til 4 °C. Med
+      $\Delta T = \Delta F / |\alpha|$, der $\alpha$ her er summen av tilbakekoblingene i W/m² per
+      grad, gir Planck-tilbakekoblingen alene ($-3{,}22$ W/m² per grad) omtrent 1,2 °C, og alle
+      tilbakekoblingene ($-1{,}16$ W/m² per grad) omtrent 3,4 °C. Skyene er mest usikre. Flere
+      bevislinjer gir samme svar.
+    tekst_elev: >-
+      Klimafølsomheten sier hvor mye varmere jorden blir når CO₂ i luften dobles. Uten andre
+      tilbakekoblinger enn at en varm jord emitterer mer, blir det omtrent 1,2 °C, men vanndamp, is og skyer
+      forsterker oppvarmingen til omtrent 3 °C.
+    doeme: >-
+      En dobling av CO₂ gir et pådriv på 3,93 W/m². Summen av tilbakekoblingene er $-1{,}16$ W/m² per grad,
+      så oppvarmingen blir $\Delta T = 3{,}93 / 1{,}16 \approx 3{,}4$ °C. Vanndamp og temperaturprofil gir
+      sammen $+1{,}30$ W/m² per grad og er den sterkeste forsterkningen.
+    misoppfatning: >-
+      Mange tror at positive tilbakekoblinger gir løpsk oppvarming. Den negative Planck-tilbakekoblingen er
+      sterkere enn de positive til sammen, så summen er negativ. Jorden finner en ny balanse, bare ved en
+      høyere temperatur.
+    byggjer_paa: [stralingspadriv, tilbakekobling, prosent-standardform-enheter]
+
+  # ---- Forhistorisk klima ----
+
+  - id: klimaarkiver
+    type: omgrep
+    nivaa: 2
+    namn: "Klimaarkiver i iskjerner, havbunnssedimenter, treringer og pollen"
+    km: [km07]
+    kjerneelement: [forskning, jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: delvis, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Klimaarkiver er naturlige materialer som har bygd seg opp lag for lag, og proxydata er
+      målinger i dem som henger sammen med klimaet. Iskjerner gir isotoper, luftbobler med CO₂ og
+      metan, støv og vulkanaske. Havbunnssedimenter gir foraminiferer og isdroppet materiale.
+      Innsjøsedimenter, treringer og pollen gir regionale serier. Arkivene går ulikt langt tilbake
+      og har ulik tidsoppløsning, så forskerne kombinerer dem.
+    tekst_elev: >-
+      Is, slam på havbunnen, trær og pollen bygger seg opp lag for lag og tar vare på spor etter klimaet.
+      Forskerne måler ikke temperaturen direkte, men noe som henger sammen med den.
+    doeme: >-
+      Iskjernen fra Dome C i Antarktis er over 3 km lang og går omtrent 800 000 år tilbake. Luftboblene viser
+      omtrent 180 ppm CO₂ i istidene og 280 ppm i mellomistidene, aldri over 300 ppm. I 2025 var årsmiddelet
+      på Mauna Loa 427 ppm.
+    misoppfatning: >-
+      Mange tror at CO₂ i iskjernene er regnet ut på samme måte som temperaturen. CO₂ er målt direkte i
+      luftboblene, mens temperaturen er en proxy som må regnes om fra isotopene i isen.
+    byggjer_paa: [kryosfaerens-deler]
+
+  - id: proxy-datering
+    type: forklaring
+    nivaa: 1
+    namn: "Proxydata, isotoper og datering"
+    km: [km07]
+    kjerneelement: [forskning]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Arkivene dateres ved å telle årlag, med radioaktiv nedbrytning (C-14 med halveringstid 5730
+      år, kalibrert med treringer, og uran og thorium i koraller) og med tefralag. $\delta^{18}$O
+      er avviket i forholdet mellom $^{18}$O og $^{16}$O fra havvann, i promille. Lav
+      $\delta^{18}$O i is betyr kaldt, og høy $\delta^{18}$O i foraminiferer betyr kaldt vann og
+      mye is på land. Proxyer kalibreres mot instrumentmålinger.
+    tekst_elev: >-
+      Forskerne finner alderen ved å telle årlag eller måle radioaktive stoffer som karbon-14. Forholdet
+      mellom tungt og lett oksygen i isen og i skall fra havbunnen viser hvor kaldt det var og hvor mye is
+      det fantes.
+    doeme: >-
+      Snø på Grønland har i dag $\delta^{18}$O på omtrent $-35$ promille. Da har omtrent 193 av 100 000
+      vannmolekyler $^{18}$O, mot 200 i havvann. En pinne med en firedel så mye $^{14}$C som atmosfæren er to
+      halveringstider gammel, altså 11 460 år før kalibrering.
+    misoppfatning: >-
+      Mange tror at høy $\delta^{18}$O alltid betyr varmt klima. I isen fra Grønland og Antarktis betyr høy
+      $\delta^{18}$O varmt, men i skall fra havbunnen betyr det kaldt vann og mye is på land. Se alltid
+      hvilket arkiv figuren viser, og hvilken vei aksen går.
+    byggjer_paa: [klimaarkiver, proporsjonalitet-funksjoner]
+
+  - id: milankovic
+    type: forklaring
+    nivaa: 1
+    namn: "Milanković-syklusene og istidssyklusene"
+    km: [km07, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eksentrisiteten (omtrent 100 000 og 400 000 år), aksehelningen (omtrent 41 000 år) og
+      presesjonen (omtrent 19 000 og 23 000 år) endrer lite på sollyset hele jorden får, men mye
+      på fordelingen. Sommersolen ved 65° N avgjør om snøen overlever sommeren og innlandsiser
+      vokser. Tilbakekoblinger fra is og albedo, CO₂ og vanndamp forsterker endringen og sprer den
+      til hele jorden.
+    tekst_elev: >-
+      Jordbanen og jordaksen endrer seg langsomt over titusener av år. Da endres hvor mye sol de nordlige
+      landområdene får om sommeren. Kjølige somre lar snøen ligge, isen vokser, og tilbakekoblinger gjør
+      resten.
+    doeme: >-
+      Innstrålingen ved 65° N midt på sommeren har variert mellom omtrent 430 og 550 W/m² de siste 800 000
+      årene, mens det årlige globale middelet bare endres med 0,1 til 0,2 %. Istidene har fulgt en rytme på
+      omtrent 100 000 år i denne perioden.
+    misoppfatning: >-
+      Mange tror at CO₂ ikke kan styre temperaturen, fordi temperaturen i Antarktis begynte å stige litt før
+      CO₂ ved slutten av istidene. Sommersolen startet oppvarmingen, og CO₂ forsterket og spredte den. For
+      hele jorden fulgte temperaturen etter CO₂.
+    byggjer_paa: [innstraling-breddegrad, tilbakekobling, massebalanse]
+
+  - id: store-klimaskifter
+    type: forklaring
+    nivaa: 2
+    namn: "Store klimaskifter i jordens historie"
+    km: [km07]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Hver tidsskala har sine årsaker. Gjennom kenozoikum ble jorden kaldere i trinn, trolig mest
+      fordi CO₂ sank, og varmetoppen PETM for 56 millioner år siden viser et brått karbonutslipp
+      med 5 til 8 °C oppvarming. I siste istids maksimum var jorden omtrent 6 °C kaldere og
+      havnivået 125 til 134 m lavere. Dansgaard–Oeschger-hendelsene, yngre dryas, holocen og den
+      lille istid viser brå og regionale endringer.
+    tekst_elev: >-
+      Klimaet har skiftet mellom varme perioder uten innlandsiser og istider. Noen ganger har skiftet skjedd
+      brått, på bare noen tiår. Hver tidsskala har sine egne årsaker.
+    doeme: >-
+      I yngre dryas, fra omtrent 12 900 til 11 700 år siden, vokste innlandsisen igjen i Norge og la igjen
+      morenerygger som Raet rundt Oslofjorden og Tromsø–Lyngen i Troms. Nigardsbreen var størst på
+      1740-tallet, under den lille istid.
+    misoppfatning: >-
+      Mange tror at den lille istid var en istid. Den var en regional avkjøling på noen tideler av en grad
+      over flere hundre år, med brevekst, men uten innlandsiser.
+    byggjer_paa: [proxy-datering, karbonkretslopet, platetektonikk-vulkanisme, milankovic]
+
+  - id: paleo-test-analog
+    type: forklaring
+    nivaa: 1
+    namn: "Paleoklima som test av modeller og analog for framtiden"
+    km: [km07]
+    kjerneelement: [forskning, modellering]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Klimamodeller settes opp med forholdene i fortiden, for eksempel siste istids maksimum, og
+      sammenlignes med klimaarkivene. Testen er streng fordi modellene ikke er justert til
+      fortiden. Paleoklima er også en bevislinje for klimafølsomheten. Den siste mellomistiden,
+      pliocen og varmetoppen PETM for 56 millioner år siden er analoger, men ingen er perfekte,
+      fordi dagens endring går mye raskere og klimaet ikke er i balanse. Eleven skal gjøre rede
+      for styrker og begrensninger.
+    tekst_elev: >-
+      Fortiden er den eneste muligheten til å teste klimamodellene i et klima som er svært annerledes enn i
+      dag. Perioder som ligner det klimaet vi kan få, gir pekepinner om framtiden.
+    doeme: >-
+      I siste istids maksimum var jorden omtrent 6 °C kaldere med et pådriv på omtrent $-7$ W/m². Det gir
+      $6/7 \approx 0{,}86$ °C per W/m², og med 3,9 W/m² for en dobling av CO₂ blir oppvarmingen omtrent
+      3,3 °C. I pliocen var det 360 til 420 ppm CO₂, og havnivået var 5 til 25 m høyere enn i dag.
+    misoppfatning: >-
+      Mange tror at klimaet alltid har endret seg, så dagens endring må være naturlig. Fortiden viser hvor
+      følsomt klimaet er for CO₂. Etter siste istid steg CO₂ omtrent 80 ppm på 7000 år, mens den nå stiger
+      omtrent 2,5 ppm per år.
+    byggjer_paa: [proxy-datering, klimamodeller, klimafolsomhet]
+
+  # ---- Menneskeskapte klimaendringer ----
+
+  - id: observerte-endringer
+    type: forklaring
+    nivaa: 1
+    namn: "Observerte klimaendringer"
+    km: [km06]
+    kjerneelement: [jordsystemer, forskning]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Klimaindikatorer som global middeltemperatur, havets varmeinnhold, havis, havnivå og
+      drivhusgasser viser det samme. Beste estimat er 1,09 °C oppvarming fra 1850–1900 til
+      2011–2020, med usikkerhetsintervall fra 0,95 til 1,20 °C. Omtrent 91 % av den ekstra
+      energien har gått til havet, og Arktis blir varmere nesten fire ganger så raskt som kloden.
+      Eleven skal tolke tidsseriene og forklare hvorfor målingene er pålitelige.
+    tekst_elev: >-
+      Lufttemperaturen stiger, havet blir varmere, isen smelter og havnivået stiger. Når helt ulike målinger
+      peker samme vei, blir bildet sterkt.
+    doeme: >-
+      Årsmiddeltemperaturen i Norge har steget med omtrent 1,4 °C fra 1901 til 2024. CO₂ i luften har økt fra
+      337 ppm i 1979 til 426 ppm i 2025 som globalt middel, og havisen i Arktis i september har minket med
+      omtrent 11 % per tiår siden 1979.
+    misoppfatning: >-
+      Mange tror at målet i Parisavtalen ble brutt i 2024, da året var mer enn 1,5 °C varmere enn i
+      1850–1900. Målet gjelder gjennomsnittet over rundt 20 år, ikke ett enkelt år.
+    byggjer_paa: [vaer-og-klima, maleusikkerhet-trend]
+
+  - id: attribusjon
+    type: forklaring
+    nivaa: 1
+    namn: "Attribusjon og FNs klimapanel"
+    km: [km06]
+    kjerneelement: [forskning, mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Deteksjon viser at endringen er større enn naturlig variasjon, og attribusjon fordeler den
+      på årsaker. Tre spor peker samme vei. Den ekstra CO₂-mengden er fossil (oksygenet, karbon-13
+      og karbon-14 i luften minker), atmosfæren har fingeravtrykk som kaldere stratosfære og
+      varmere troposfære, og modeller med og uten menneskeskapt pådriv skiller seg fra hverandre.
+      FNs klimapanel vurderer publisert forskning og skiller sannsynlighet fra tillit.
+    tekst_elev: >-
+      Forskerne vet at oppvarmingen er menneskeskapt fordi flere uavhengige spor peker mot den samme
+      årsaken. FNs klimapanel samler forskningen og sier hvor sikker hver konklusjon er.
+    doeme: >-
+      Fra 1750 til 2019 slapp mennesker ut 685 milliarder tonn karbon (GtC), mens karbonet i atmosfæren økte
+      med 285 GtC, så havet og landjorden har tatt opp resten. Av de 1,26 °C oppvarmingen i 2016–2025 var
+      1,24 °C menneskeskapt.
+    misoppfatning: >-
+      Mange tror at det er solen som har varmet opp kloden de siste tiårene. Solstrålingen er målt fra
+      satellitt siden 1978 og har ikke økt, og en sterkere sol ville gjort stratosfæren varmere, ikke
+      kaldere.
+    byggjer_paa: [observerte-endringer, klimamodeller, naturlig-variasjon]
+
+  - id: scenarier-prognoser
+    type: forklaring
+    nivaa: 1
+    namn: "Utslippsscenarier og prognoser for framtidens klima"
+    km: [km06, km08]
+    kjerneelement: [modellering, mennesket]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Framskrivningene lages med klimamodeller for SSP-scenarier. Fram mot 2040 er oppvarmingen
+      nesten lik i alle scenariene, og mot 2100 er beste estimat 1,4 °C i SSP1-1.9 og 4,4 °C i
+      SSP5-8.5. Oppvarmingen øker nesten i takt med samlede CO₂-utslipp, omtrent 0,45 °C per 1000
+      milliarder tonn CO₂. Klimaet er tregt, og havnivået stiger i hundrevis av år. Klima i Norge
+      2025 gir tallene for Norge.
+    tekst_elev: >-
+      Hvor varmt det blir i 2100, avhenger mest av hvor mye vi slipper ut fra nå av. Forskerne regner derfor
+      ut flere mulige framtider, én for hvert utslippsscenario.
+    doeme: >-
+      Med høye utslipp (SSP3-7.0) blir Norge i gjennomsnitt 3,4 °C varmere i 2071–2100 enn i 1991–2020, og
+      skisesongen blir 68 dager kortere. Med lave utslipp blir oppvarmingen 1,0 °C.
+    misoppfatning: >-
+      Mange tror at temperaturen synker igjen når utslippene stopper. Temperaturen holder seg omtrent der den
+      er når CO₂-utslippene er netto null, og havnivået fortsetter å stige i hundrevis av år.
+    byggjer_paa: [klimamodeller, klimafolsomhet]
+
+  - id: trend-eller-variasjon
+    type: prosedyre
+    nivaa: 2
+    namn: "Rekordmåned, trend og naturlig variasjon"
+    km: [km06]
+    kjerneelement: [forskning]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Casen med oktober 2026 øver på å vurdere en rekordmåned mot trend og naturlig variasjon. Én
+      måned beviser ingenting. Klimasignalet ligger i hvor ofte slike måneder kommer, og i at
+      uavhengige målinger (lufttemperatur, havtemperatur, havis og varmere høster) peker samme
+      vei. Hvor mye klimaendringene bidro til én bestemt hendelse, krever en attribusjonsstudie.
+      Eleven må alltid oppgi normalperioden.
+    tekst_elev: >-
+      Én rekordvarm måned beviser ikke klimaendringer, og én kald vinter motbeviser dem ikke. Se heller på
+      hvor ofte slike måneder kommer, og om flere ulike målinger peker samme vei.
+    doeme: >-
+      Oktober 2026 var 2,7 °C over normalen for 1991–2020 og den tredje varmeste som er målt i Norge. Bare
+      oktober 1961 og oktober 2000 var varmere. Men oktober var mer enn 1,5 °C over normalen bare to ganger
+      fra 1960 til 1999, og fem ganger fra 2020 til 2026.
+    misoppfatning: >-
+      Mange tror at en kald vinter i Norge viser at det ikke blir varmere. Januar 2026 var svært kald i
+      Norge, men blant de varmeste januarmånedene som er målt for kloden som helhet. Klimaet beskrives med
+      gjennomsnitt over mange år.
+    byggjer_paa: [observerte-endringer, naturlig-variasjon, maleusikkerhet-trend]

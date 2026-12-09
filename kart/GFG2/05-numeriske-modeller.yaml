@@ -1,0 +1,195 @@
+# Del V
+klynge: numeriske-modeller
+namn: Numeriske modeller
+farge: "#7A4E8C"   # lyng, fargen til delen i Jordens puls
+nodar:
+
+  # ---- Numeriske modeller i geofag ----
+
+  - id: modell-rutenett
+    type: forklaring
+    nivaa: 1
+    namn: "Fra fysiske lover til beregninger på et rutenett"
+    km: [km05]
+    kjerneelement: [modellering]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      En numerisk modell deler atmosfæren eller havet i et tredimensjonalt rutenett, med ett tall
+      for hver størrelse i hver rute. Den regner seg fram ett tidssteg om gangen med lovene for
+      bevegelse, energi, masse og vann, slik at $\text{ny verdi} = \text{gammel verdi} +
+      \text{endring per sekund} \cdot \Delta t$. Eleven skal gjøre rede for oppbyggingen med egne
+      ord, ikke løse likningene.
+    tekst_elev: >-
+      En værmodell deler luften i millioner av små bokser. I hver boks regner den ut temperatur, vind og
+      fuktighet med fysikkens lover. Så går den et lite tidssteg fram i tid og gjør det samme igjen.
+    doeme: >-
+      MEPS, som gir varslene på Yr, har ruter på 2,5 km og 65 lag i høyden, omtrent 66 millioner bokser
+      over Norden. Blåser det 10 m/s fra vest, flytter luften seg 600 m på et tidssteg på 60 s, og ruten
+      blir omtrent 0,5 °C varmere når naboruten i vest er 2 °C varmere.
+    misoppfatning: >-
+      Mange tror at værmodellen finner varselet ved å lete etter en dag i fortiden som lignet på i dag.
+      Den regner ut været fra fysikkens lover, ett tidssteg om gangen, fra tilstanden i atmosfæren nå.
+    byggjer_paa: [kraft-og-bevegelse, programmering]
+
+  - id: opplosning-parameterisering
+    type: omgrep
+    nivaa: 2
+    namn: "Oppløsning, tidssteg og parameterisering"
+    km: [km05]
+    kjerneelement: [modellering]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Oppløsningen er rutestørrelsen. Halveres rutene, blir det fire ganger så mange ruter i et
+      kart, og tidssteget må også bli kortere for at modellen ikke skal bli ustabil, til sammen
+      omtrent åtte ganger så mye regning. Prosesser som er mindre enn en rute, som skyer, nedbør,
+      turbulens og havvirvler, parameteriseres ut fra verdiene i ruten. Parameteriseringene er en
+      viktig grunn til at modeller gir litt ulike svar.
+    tekst_elev: >-
+      Jo mindre rutene er, desto flere detaljer ser modellen, men desto mer må datamaskinen regne. Byger
+      som er mindre enn en rute, ser ikke modellen. Den regner ut virkningen av dem fra temperaturen,
+      fuktigheten og vinden i ruten.
+    doeme: >-
+      Med ruter på 2,5 km kjenner du igjen fjordene og fjellene på Vestlandet. Med 10 km, omtrent som i den
+      globale modellen til ECMWF, er fjordene fylt igjen. En bygesky på 5 km er bare to ruter bred i MEPS,
+      og det er en grunn til at lokale byger er vanskelige å varsle.
+    misoppfatning: >-
+      Mange tror at tallet modellen regner ut, gjelder akkurat der skolen ligger. Modellen har ett tall for
+      hele ruten på 2,5 km, og ruten kan ligge høyere eller lavere enn skolen.
+    byggjer_paa: [modell-rutenett]
+
+  - id: dataassimilering-ensembler
+    type: omgrep
+    nivaa: 1
+    namn: "Startverdier, dataassimilering og ensembler"
+    km: [km05, km04]
+    kjerneelement: [modellering]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Startverdiene kommer fra dataassimilering, der forrige modellvarsel justeres mot nye
+      observasjoner etter usikkerheten i begge. Resultatet er en analyse, og analyser mange tiår
+      bakover kalles en reanalyse (ERA5). Atmosfæren er kaotisk, så små feil i startverdiene
+      vokser, og grensen for varsler er omtrent to uker. Et ensemble med litt ulike startverdier
+      viser usikkerheten og gir sannsynligheter.
+    tekst_elev: >-
+      Før modellen kan regne, må den vite tilstanden i atmosfæren nå. Den blander nye målinger med sitt eget
+      forrige varsel. Små feil i starten vokser, så modellen kjøres mange ganger med litt ulike startverdier
+      for å se usikkerheten.
+    doeme: >-
+      Den globale modellen til ECMWF kjøres som et ensemble med 51 medlemmer, og MEPS for Norden har 30.
+      I ensemblevarselet fra MEPS for Bergen 20. november 2026 lå lufttrykket i alle medlemmene innenfor
+      2 hPa den første natten, mens spennet var nesten 6 hPa mot slutten av varselet.
+    misoppfatning: >-
+      Mange tror at et kaotisk system er tilfeldig, slik at modellene bare gjetter. Atmosfæren følger
+      fysikkens lover hele tiden, men små feil i startverdiene vokser, så varselet blir mer usikkert jo
+      lenger fram det gjelder.
+    byggjer_paa: [modell-rutenett]
+
+  - id: havmodeller
+    type: forklaring
+    nivaa: 2
+    namn: "Havmodeller og driftsberegninger"
+    km: [km05]
+    kjerneelement: [modellering]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      En havmodell er bygd som en værmodell, men regner ut strøm, temperatur, salinitet og
+      vannstand. Den får pådriv (vind, varme og ferskvann) fra en værmodell og brukes til
+      havvarsler, prosesstudier og klimastudier. En driftmodell som OpenDrift flytter mange
+      partikler med strømmen fra havmodellen og en andel av vinden, vindfaktoren, og spredningen
+      viser usikkerheten.
+    tekst_elev: >-
+      En havmodell regner ut strøm, temperatur og salinitet i havet og får vinden fra en værmodell. Faller
+      noen over bord, kan en driftmodell regne ut hvor personen kan ha drevet.
+    doeme: >-
+      Havmodellen NorKyst, som Meteorologisk institutt og Havforskningsinstituttet bruker langs
+      norskekysten, har ruter på 800 m. Under ekstremværet Amy viste den saltere vann presset inn mot kysten
+      vest for Bergen og strøm på opptil nesten 2 m/s.
+    misoppfatning: >-
+      Mange tror at alt som flyter, driver bare med strømmen. Vinden betyr også noe, og mer jo mer av
+      gjenstanden som stikker opp av vannet, så en redningsflåte driver annerledes enn en person i vannet.
+    byggjer_paa: [opplosning-parameterisering, vinddrevne-strommer]
+
+  - id: klimamodeller
+    type: omgrep
+    nivaa: 1
+    namn: "Klimamodeller og jordsystemmodeller"
+    km: [km05, km06]
+    kjerneelement: [modellering]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      En klimamodell kobler atmosfæren, havet, havisen og landoverflaten og regner ut statistikken
+      over været i flere tiår. Svaret avhenger mest av pådrivet og tilbakekoblingene, ikke av
+      startverdiene. En jordsystemmodell har også karbonkretsløpet. Modellene sammenlignes i CMIP,
+      kjøres for SSP-scenarier og nedskaleres for Norge. En klimaframskrivning sier hva som skjer
+      hvis, ikke hva som vil skje.
+    tekst_elev: >-
+      En klimamodell regner ut været år etter år i hundre år, men det er gjennomsnittet og variasjonen over
+      mange år som betyr noe. Den viser hvordan klimaet kan bli med ulike utslipp.
+    doeme: >-
+      Den norske jordsystemmodellen NorESM2 har ruter på omtrent 100 til 200 km i atmosfæren. I scenariet
+      SSP2-4.5 betyr 4.5 at strålingspådrivet er omtrent 4,5 W/m² i 2100, ikke at det blir 4,5 °C varmere.
+    misoppfatning: >-
+      Mange tror at vi ikke kan stole på klimamodeller når vi ikke engang kan varsle været om tre uker.
+      Værvarselet avhenger av startverdiene, mens klimaframskrivningen avhenger av pådrivet. Ingen vet hvor
+      neste boble i en kjele kommer, men vannet blir varmere når platen skrus opp.
+    byggjer_paa: [opplosning-parameterisering, stralingspadriv, tidsskalaer]
+    forvekslast_med: [dataassimilering-ensembler]
+
+  - id: modelltesting
+    type: prosedyre
+    nivaa: 2
+    namn: "Teste og videreutvikle modeller"
+    km: [km05]
+    kjerneelement: [modellering, forskning]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Værmodeller verifiseres hver dag mot været som kom, og sannsynlighetsvarsler testes over
+      mange dager. Klimamodeller evalueres mot dagens klima, oppvarmingen de siste 150 årene,
+      store vulkanutbrudd og klimaet i fortiden. Forbedringene kommer fra mer regnekraft, flere
+      observasjoner, bedre dataassimilering og bedre parameteriseringer. KI-modeller som AIFS
+      lærer av reanalyser og trenger fortsatt de fysiske modellene.
+    tekst_elev: >-
+      Et værvarsel kan sjekkes noen dager senere. En klimaframskrivning for 2100 kan først sjekkes i 2100,
+      så klimamodellene testes på dagens klima, de siste 150 årene og klimaet i fortiden.
+    doeme: >-
+      For varsler tre til ti dager fram har kvaliteten blitt omtrent én dag bedre for hvert tiår siden 1980.
+      Hos ECMWF holdt varslene for 500 hPa god kvalitet omtrent fire og en halv dag fram på slutten av
+      1980-tallet, og omtrent sju dager fram i 2025.
+    misoppfatning: >-
+      Mange tror at en klimamodell som gjenskaper klimaet i fortiden, er bevist riktig. En god test gir mer
+      tillit til modellen, men beviser ikke at den er riktig. Klarer den ikke testen, viser forskjellen hvor
+      modellen bør forbedres.
+    byggjer_paa: [dataassimilering-ensembler, klimamodeller]
+
+  - id: egen-modell
+    type: prosedyre
+    nivaa: 2
+    namn: "Lage en enkel modell"
+    km: [km05]
+    kjerneelement: [modellering]
+    verbnivaa: bruke
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: ja}
+    tekst_laerar: >-
+      Eleven kjører en energibalansemodell med én rute for hele jorden i Python eller regneark,
+      med innstrålingen $S(1-\alpha)/4 \approx 238$ W/m² ($S = 1361$ W/m², $\alpha = 0{,}30$),
+      utstrålingen $(1-\varepsilon/2)\,\sigma T^4$ og $T_\text{ny} = T +
+      (\text{inn}-\text{ut})\,\Delta t / C$. Modellen viser pådriv, treghet fra havet og
+      ustabilitet ved for lange tidssteg, og eleven vurderer hva den utelater.
+    tekst_elev: >-
+      Du lager en enkel klimamodell med én eneste rute for hele jorden. Den regner ut strålingen jorden tar
+      opp og emitterer, og endrer temperaturen ett tidssteg om gangen.
+    doeme: >-
+      Med emissivitet 0,78, et havlag på 70 m og tidssteg på et halvt år stiger temperaturen fra 280 K til
+      282,0 K i første steg og nærmer seg 288 K. Øker emissiviteten til 0,80, blir likevekten omtrent
+      1,2 °C høyere.
+    misoppfatning: >-
+      Mange tror at et lengre tidssteg bare gir et grovere svar som havner på samme sted. Med tidssteg på
+      3 år svinger temperaturen, og med 5 år hopper den til helt urimelige verdier, så svaret blir galt og
+      ikke bare grovt.
+    byggjer_paa: [modell-rutenett, programmering, drivhuseffekten]

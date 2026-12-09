@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fagkart – PGelisa på tur</title>
+<meta name="description" content="Interaktive fagkart over læreplaner i videregående skole: kompetansemål, begreper, metoder og forkunnskaper, og hvordan de henger sammen. Laget av Elisabeth Engum.">
+<link rel="icon" type="image/svg+xml" href="__FAVIKON__">
+<style>
+/*
+VOICE: rolig og vennlig, som en turbeskrivelse for lærere og elever
+IDEA: en brytende bølge i vestlandsk kystlys, fra designsystemet «PGelisa på tur»
+PICTURE: det fulle merket til PGelisa på tur, solen som går ned i havet
+COLOUR and TYPE: skum, brenning (merke) og dypvann (dyp), smørblomst som eneste aksent; Bricolage Grotesque og Atkinson Hyperlegible
+LAYOUT: toppfelt i dyp, tittel og motiv side om side, kort for hvert kart, bunntekst i dyp
+*/
+/*__LANDINGFONTS__*/
+:root {
+  color-scheme: light;
+  --skum: #F6F9F7; --flate: #FFFFFF; --flate-tonet: #DCF0EC;
+  --tekst: #0B2B2E; --tekst-dempet: #4F5E5D;
+  --linje: #D2D9D8; --linje-sterk: #6B7B79;
+  --merke: #13A091; --merke-pa: #06201E; --merke-tekst: #06695F;
+  --dyp: #0E4A52; --dyp-pa: #FFFFFF;
+  --aksent-sol: #F7D63B; --aksent-sol-pa: #2B2400; --markering: #FBECAC;
+  --fokus: #06695F;
+  --font-titler: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-tekst: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --skum: #0B2224; --flate: #12302F; --flate-tonet: #173F3D;
+    --tekst: #EAF3F0; --tekst-dempet: #D2D9D8;
+    --linje: #2C4A48; --linje-sterk: #98A9A7;
+    --merke: #3FBBAB; --merke-tekst: #70D2C3;
+    --dyp: #2D646C;
+    --markering: #3B3A12;
+    --fokus: #C9D43C;
+  }
+}
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--skum); color: var(--tekst); font: 17px/1.6 var(--font-tekst); overflow-x: clip; }
+a { color: var(--merke-tekst); font-weight: 700; text-underline-offset: .15em; }
+:focus-visible { outline: 2px solid var(--fokus); outline-offset: 2px; }
+.toppfelt :focus-visible, .bunn :focus-visible { outline-color: var(--aksent-sol); }
+h1, h2, h3 { font-family: var(--font-titler); font-weight: 700; line-height: 1.08; text-wrap: balance; margin: 0; color: var(--tekst); }
+h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); letter-spacing: -.01em; margin-bottom: 1rem; }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2rem); margin-bottom: 1rem; }
+h3 { font-size: 1.35rem; }
+p { margin: 0 0 1rem; max-width: 66ch; }
+code { font-size: .9em; overflow-wrap: anywhere; }
+.innhold { max-width: 1120px; margin: 0 auto; padding: 0 max(5vw, 16px); }
+
+.toppfelt { background: var(--dyp); color: var(--dyp-pa); }
+.toppfelt .innhold { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 56px; }
+.toppfelt .navn { display: block; line-height: 0; padding: 8px 0; }
+.toppfelt .navn img, .bunn .logo { display: block; height: 40px; width: auto; }
+.toppfelt a { color: var(--dyp-pa); }
+.toppfelt nav { display: flex; gap: 1.2rem; flex-wrap: wrap; font-size: .95rem; }
+
+.hero { padding: clamp(28px, 5vw, 64px) 0; }
+.hero .innhold { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 860px) { .hero .innhold { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+.etikett { display: inline-block; font-family: var(--font-titler); font-weight: 700; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--merke-tekst); margin-bottom: .8rem; }
+.ingress { font-size: 1.2rem; }
+.merke { display: block; width: min(100%, 360px); height: auto; justify-self: center; }
+
+section.band { padding: clamp(24px, 4vw, 48px) 0; }
+section.tonet { background: var(--flate-tonet); }
+ul.kart { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+ul.kart > li { background: var(--flate); border: 1px solid var(--linje); border-radius: 12px; padding: 1.25rem; display: flex; flex-direction: column; gap: .4rem; }
+ul.kart .versjon { font-size: .9rem; color: var(--tekst-dempet); }
+.knapper { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .6rem; }
+.knapp { display: inline-flex; align-items: center; min-height: 44px; font: 700 1rem/1.2 var(--font-tekst); text-decoration: none; padding: .6rem 1.2rem; border-radius: 12px; border: 1px solid var(--linje-sterk); color: var(--merke-tekst); background: transparent; }
+.knapp.primar { background: var(--merke); border-color: var(--merke); color: var(--merke-pa); }
+.knapp:hover { border-color: var(--merke-tekst); }
+.forklaring { font-size: .95rem; color: var(--tekst-dempet); margin-top: 1rem; }
+.to { display: grid; gap: 1.5rem; }
+@media (min-width: 760px) { .to { grid-template-columns: 1fr 1fr; } }
+.to h3 { margin-bottom: .5rem; }
+
+.bunn { background: var(--dyp); color: var(--dyp-pa); padding: 1.5rem 0; font-size: .95rem; }
+.bunn p { margin: 0 0 .4rem; max-width: none; }
+.bunn .logo { margin-bottom: 1rem; }
+.bunn a { color: var(--dyp-pa); }
+@media (max-width: 600px) { body { font-size: 16px; } .toppfelt nav { display: none; } .merke { width: min(55%, 200px); } .hero .innhold { gap: 1.25rem; } }
+@media print { .toppfelt, .bunn { background: none; color: #000; } }
+</style>
+</head>
+<body>
+<header class="toppfelt">
+  <div class="innhold">
+    <a class="navn" href="https://pgelisa.no/"><img src="__LOGO_MORK__" alt="PGelisa på tur" width="200" height="40"></a>
+    <nav aria-label="Snarveier">
+      <a href="#kartene">Kartene</a>
+      <a href="#bruk">Slik bruker du kartene</a>
+      <a href="#om">Om fagkartene</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="innhold">
+      <div>
+        <span class="etikett">Fagkart</span>
+        <h1>Se hvordan faget henger sammen</h1>
+        <p class="ingress">Et fagkart viser kompetansemålene, begrepene og metodene i et fag, hva du bør kunne fra før, og hva som bygger på hva. Elever ser hva de kan, og hva som er neste steg. Lærere kan bruke kartet når de planlegger.</p>
+        <p>Kartene virker på mobil, og uten nett etter at du har åpnet dem én gang.</p>
+      </div>
+      <img class="merke" src="__LOGO_FULLT__" alt="Logoen til PGelisa på tur: en sol som går ned i havet, med fjell og kyst." width="360" height="360">
+    </div>
+  </div>
+
+  <section class="band tonet" id="kartene" aria-labelledby="kart-tittel">
+    <div class="innhold">
+      <h2 id="kart-tittel">Kartene</h2>
+      <ul class="kart">
+__KART__
+      </ul>
+      <p class="forklaring">Flere fag kan komme etter hvert.</p>
+    </div>
+  </section>
+
+  <section class="band" id="bruk" aria-labelledby="bruk-tittel">
+    <div class="innhold">
+      <h2 id="bruk-tittel">Slik bruker du kartene</h2>
+      <div class="to">
+        <div>
+          <h3>For elever</h3>
+          <p>Åpne elevvisningen. Under «Hva kan jeg?» markerer du hvor godt du kan hvert begrep, og «Neste steg» foreslår hva du bør ta fatt på. Løypene viser en rekkefølge læreren har satt, for eksempel repetisjon til eksamen.</p>
+          <p>Det du markerer, blir liggende i nettleseren din og sendes ikke noe sted. Du kan lagre en kopi som fil.</p>
+        </div>
+        <div>
+          <h3>For lærere</h3>
+          <p>Lærervisningen har faglige forklaringer, eksempler og vanlige misforståelser for hver node. Under «Flere valg» kan du markere en årsplan eller velge hvilke fag elevene har hatt fra før.</p>
+          <p>Elevvisningen kan legges inn som en lenke i itslearning. Legg til <code>?vising=elev</code> bak adressen til kartet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tonet" id="om" aria-labelledby="om-tittel">
+    <div class="innhold">
+      <h2 id="om-tittel">Om fagkartene</h2>
+      <p>Kartene er laget av Elisabeth Engum med hjelp av KI (Claude). De er utkast og kan ha faglige feil. Finner du en feil, eller har du et forslag, kan du <a href="https://github.com/PGelisa/fagkart-offentlig/issues">melde fra på GitHub</a>. Skriv aldri navn eller andre opplysninger om elever der.</p>
+      <p>Innholdet i kartene er © Elisabeth Engum, alle rettigheter forbeholdt. Læreplanteksten kommer fra Utdanningsdirektoratet.</p>
+      <p>Visningen bygger på Fagkart av Torodd F. Ottestad (lektorodd/fagkart, MIT-lisens).</p>
+    </div>
+  </section>
+</main>
+
+<footer class="bunn">
+  <div class="innhold">
+    <img class="logo" src="__LOGO_MORK__" alt="PGelisa på tur" width="200" height="40">
+    <p>Elisabeth Engum</p>
+    <p>Ingen elevdata blir samlet inn.</p>
+  </div>
+</footer>
+<script>
+// Offline after the first visit (the same service worker as the maps use); silent when it cannot be registered
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('./sw.js').catch(function () {});
+</script>
+</body>
+</html>

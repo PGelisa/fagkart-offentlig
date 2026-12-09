@@ -1,0 +1,198 @@
+# Løyper satt av læreren: rekkefølger av noder for et bestemt formål. Utkast 9.12.2026.
+loeyper:
+  - id: repetisjon-eksamen
+    namn: Repetisjon til eksamen
+    skildring: >-
+      Kjernen i alle de åtte delene, fra strålingsbalansen til naturfarer, i en rekkefølge
+      der det du repeterer, bygger på det du har repetert før.
+    nodar:
+      - stralingsbalanse
+      - drivhuseffekten
+      - stralingspadriv
+      - corioliseffekten
+      - geostrofisk-balanse
+      - oppvelling
+      - stabilitet
+      - trecellemodellen
+      - jetstrommer
+      - ekstratropisk-lavtrykk
+      - tolke-vaerutvikling
+      - termohalin-sirkulasjon
+      - enso
+      - havis
+      - dataassimilering-ensembler
+      - klimamodeller
+      - karbonkretslopet
+      - klimafolsomhet
+      - proxy-datering
+      - milankovic
+      - attribusjon
+      - scenarier-prognoser
+      - havnivastigning
+      - utslippskutt
+      - risiko
+      - klimatilpasning
+      - baerekraftsvurdering
+      - klima-og-naturfarer
+  - id: vaerkart-fra-bunnen
+    namn: Værkart fra bunnen
+    skildring: >-
+      Alt du trenger for å lese et værkart og følge et lavtrykk over flere dager, fra lufttrykk og
+      corioliseffekten til fronter, høydekart og meteogram.
+    nodar:
+      - lufttrykk
+      - trykkgradientkraft
+      - corioliseffekten
+      - geostrofisk-balanse
+      - atmosfaerens-lag
+      - luftfuktighet
+      - latent-varme
+      - adiabatisk-avkjoling
+      - skyer-nedbor
+      - stabilitet
+      - trecellemodellen
+      - jetstrommer
+      - rossbybolger
+      - luftmasser-fronter
+      - ekstratropisk-lavtrykk
+      - bakkekart
+      - hoydekart
+      - satellitt-radar
+      - meteogram-prognosekart
+      - tolke-vaerutvikling
+  - id: klima-straling-til-konsekvenser
+    namn: Klima fra stråling til konsekvenser
+    skildring: >-
+      Den røde tråden i klimadelen. Du starter med strålingsbalansen og drivhuseffekten, går via
+      tilbakekoblinger og karbonkretsløpet til observerte endringer og prognoser, og ender med
+      konsekvenser, utslippskutt og tilpasning.
+    nodar:
+      - kortbolget-langbolget
+      - albedo
+      - stralingsbalanse
+      - drivhuseffekten
+      - stralingspadriv
+      - tilbakekobling
+      - klimafolsomhet
+      - karbonkretslopet
+      - vaer-og-klima
+      - naturlig-variasjon
+      - observerte-endringer
+      - attribusjon
+      - scenarier-prognoser
+      - konsekvenser
+      - havnivastigning
+      - vippepunkter
+      - utslippskutt
+      - klimatilpasning
+      - individ-og-samfunn
+  - id: kom-i-gang
+    namn: Kom i gang med Geofag 2
+    skildring: >-
+      Det du har med deg fra naturfag, geografi og matematikk, og de første stedene i Geofag 2 der
+      du bruker det. Passer særlig for deg som ikke har hatt Geofag 1 eller Fysikk 1.
+    maalgruppe: [VG1]
+    nodar:
+      - temperatur-og-varme
+      - elektromagnetisk-straling
+      - prosent-standardform-enheter
+      - kortbolget-langbolget
+      - tetthet-og-oppdrift
+      - tetthet-luft-sjovann
+      - kraft-og-bevegelse
+      - lufttrykk
+      - corioliseffekten
+      - vannets-kretslop
+      - jordsystemene
+      - karbon-i-naturen
+      - vekselvirkninger
+      - grafer-og-statistikk
+      - maleusikkerhet-trend
+  - id: havet
+    namn: Havet
+    skildring: >-
+      Fra tettheten og lagdelingen i sjøvannet via corioliseffekten og ekmantransport til
+      havstrømmene, samspillet med atmosfæren og havet som karbonlager, og til slutt havnivå og stormflo.
+    nodar:
+      - tetthet-luft-sjovann
+      - lagdeling-havet
+      - corioliseffekten
+      - geostrofisk-balanse
+      - ekmantransport
+      - oppvelling
+      - vindbeltene
+      - vinddrevne-strommer
+      - termohalin-sirkulasjon
+      - havstrommer-norge
+      - bolger-tidevann
+      - varmeutveksling-hav
+      - enso
+      - nao-telekobling
+      - havet-karbonlager
+      - havmodeller
+      - havnivastigning
+      - stormflo
+  - id: kryosfaeren
+    namn: Kryosfæren
+    skildring: >-
+      Snø, havis, isbreer, innlandsis og permafrost. Du ser på massebalansen, havisen og isbremmene,
+      tilbakekoblingene i kryosfæren, hva isen forteller om fortidens klima, og hva smeltingen betyr
+      for havnivå og naturfarer.
+    nodar:
+      - kryosfaerens-deler
+      - albedo
+      - massebalanse
+      - havis
+      - isbremmer
+      - tilbakekobling
+      - kryosfaere-tilbakekobling
+      - klimaarkiver
+      - proxy-datering
+      - milankovic
+      - havnivastigning
+      - vippepunkter
+      - skred-kryosfaeren
+  - id: havet-og-kryosfaeren
+    namn: Havet og kryosfæren
+    skildring: >-
+      Havet og kryosfæren samlet. Du starter med sjøvannet og havstrømmene, går videre til havisen,
+      isbreene og innlandsisen, og ender med tilbakekoblinger, havnivå og vippepunkter, der havet og
+      isen virker sammen.
+    nodar:
+      - tetthet-luft-sjovann
+      - lagdeling-havet
+      - corioliseffekten
+      - geostrofisk-balanse
+      - ekmantransport
+      - oppvelling
+      - vindbeltene
+      - vinddrevne-strommer
+      - termohalin-sirkulasjon
+      - havstrommer-norge
+      - varmeutveksling-hav
+      - tilbakekobling
+      - enso
+      - havet-karbonlager
+      - kryosfaerens-deler
+      - massebalanse
+      - havis
+      - isbremmer
+      - kryosfaere-tilbakekobling
+      - havnivastigning
+      - vippepunkter
+  - id: feltarbeid
+    namn: Feltarbeid
+    skildring: >-
+      Fra det du har gjort i geografi og naturfag til et eget feltarbeid i havet, atmosfæren eller
+      kryosfæren. Du planlegger, måler, bearbeider dataene, sammenligner med normalen og presenterer
+      resultatene.
+    nodar:
+      - feltarbeid-geografi
+      - problemstilling-plan
+      - representativitet-metadata
+      - datainnsamling-hms
+      - grafer-og-statistikk
+      - maleusikkerhet-trend
+      - vaer-og-klima
+      - bearbeiding-visualisering
+      - presentasjon-refleksjon

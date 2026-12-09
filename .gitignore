@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.pyc
+dist/publiser/
+viewer/screenshots/
+viewer/skjermbilete/
+
+# Built by viewer/build.mjs but not part of this map (landing page and service worker from lektorodd/fagkart)
+dist/index.html
+dist/sw.js
+
+# Zip-filene fra pakke.sh
+pakker/
+
+# Filer som macOS lager i mapper du åpner i Finder
+.DS_Store

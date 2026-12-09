@@ -1,0 +1,12 @@
+{
+  "format": "fagkart-endringar/1",
+  "kart": "GFG2",
+  "versjonar": [
+    {
+      "versjon": "2026.1",
+      "dato": "2026-12-09",
+      "samandrag": "Første utkast til fagkartet, med de samme åtte delene som Jordens puls, 2. utgave.",
+      "utrekna": false
+    }
+  ]
+}

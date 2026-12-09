@@ -1,0 +1,71 @@
+laereplan: GFG01-03
+namn: "Jordens puls – fagkart for Geofag 2"
+versjon: "2026.1"
+maalform: nb
+stil: jordens-puls          # utseendet til læreboken Jordens puls, 2. utgave (farger, fonter, en farge per del)
+kjelde: https://www.udir.no/lk20/GFG01-03
+# VG1 = naturfag vg1, geografi og matematikk 1P eller 1T, med grunnskolen. Dette er kravet til forkunnskaper.
+# VG1-GFG1 og VG1-FYS1 = i tillegg Geofag 1 eller Fysikk 1. De er ikke krav, men gir støtte.
+forkunnskapsfag: [VG1, VG1-GFG1, VG1-FYS1]
+kjerneelement:
+  - {id: feltarbeid, namn: Geofaglig feltarbeid}
+  - {id: jordsystemer, namn: Jordsystemer i tid og rom}
+  - {id: modellering, namn: Modeller og modellering}
+  - {id: mennesket, namn: Mennesket i jordsystemene}
+  - {id: forskning, namn: Forskning}
+kompetansemaal:
+  - id: km01
+    tekst: "gjøre rede for vekselvirkninger mellom de ulike jordsystemene, og hvordan disse kan påvirke havet, atmosfæren og kryosfæren"
+    verb: [gjøre rede for]
+    klynge: jorden-som-system
+    udir_kode: KM12698
+  - id: km02
+    tekst: "gjøre rede for strålingsbalanse, strålingsfordeling og strålingspådriv og bruke disse til å forstå den globale sirkulasjonen i atmosfæren"
+    verb: [gjøre rede for, bruke]
+    klynge: energi-og-bevegelse
+    udir_kode: KM12695
+  - id: km03
+    tekst: "gjøre rede for konsekvensene av jordens rotasjon, tetthetsforskjeller og trykkforskjeller og hvordan de påvirker havet og atmosfæren"
+    verb: [gjøre rede for]
+    klynge: energi-og-bevegelse
+    udir_kode: KM12697
+  - id: km04
+    tekst: "gjøre rede for hvordan ulike værsystemer oppstår og utvikler seg på global, regional og lokal skala, og tolke ulike værkart og værutvikling"
+    verb: [gjøre rede for, tolke]
+    klynge: atmosfaeren-og-vaeret
+    udir_kode: KM12696
+  - id: km05
+    tekst: "gjøre rede for hvordan numeriske modeller i geofag bygges opp og videreutvikles, og beskrive hvordan modellene brukes innenfor værvarsling, havmodellering og klimaforskning"
+    verb: [gjøre rede for, beskrive]
+    klynge: numeriske-modeller
+    udir_kode: KM12699
+  - id: km06
+    tekst: "gjøre rede for klimasystemet på ulike skalaer i tid og rom og vurdere antropogen klimapåvirkning"
+    verb: [gjøre rede for, vurdere]
+    klynge: klimaet
+    udir_kode: KM12700
+  - id: km07
+    tekst: "gjøre rede for forskning på forhistorisk klima, og hvordan det bidrar til å lage prognoser for framtidens klima"
+    verb: [gjøre rede for]
+    klynge: klimaet
+    udir_kode: KM12701
+  - id: km08
+    tekst: "drøfte konsekvenser av klimaendringer for enkeltmennesker, samfunn og økosystem, og vurdere bærekraftige løsninger for hvordan enkeltmennesker og samfunn kan redusere og tilpasse seg klimaendringer i nåtid og framtid"
+    verb: [drøfte, vurdere]
+    klynge: mennesket-i-jordsystemene
+    udir_kode: KM12702
+  - id: km09
+    tekst: "drøfte hvordan energiressurser fra hav og atmosfære kan utnyttes på en bærekraftig måte, både nasjonalt og globalt"
+    verb: [drøfte]
+    klynge: mennesket-i-jordsystemene
+    udir_kode: KM12703
+  - id: km10
+    tekst: "gjennomføre geofaglig feltarbeid knyttet til havet, atmosfæren eller kryosfæren, bearbeide og tolke de innsamlede dataene og presentere resultatene"
+    verb: [gjennomføre, bearbeide, tolke, presentere]
+    klynge: feltarbeid-i-praksis
+    udir_kode: KM12704
+  - id: km11
+    tekst: "vurdere risiko ved naturfarer som følge av fenomener i atmosfæren, havet og kryosfæren og drøfte hvordan klimaendringer kan påvirke disse"
+    verb: [vurdere, drøfte]
+    klynge: mennesket-i-jordsystemene
+    udir_kode: KM12705

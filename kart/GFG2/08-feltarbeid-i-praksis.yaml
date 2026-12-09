@@ -1,0 +1,83 @@
+# Del VIII
+klynge: feltarbeid-i-praksis
+namn: Feltarbeid i praksis
+farge: "#6B7A2E"   # tare, fargen til delen i Jordens puls
+nodar:
+
+  # ---- Feltarbeid i hav, atmosfære eller kryosfære ----
+
+  - id: datainnsamling-hms
+    type: prosedyre
+    nivaa: 2
+    namn: "Målinger i felt med god HMS"
+    km: [km10]
+    kjerneelement: [feltarbeid]
+    verbnivaa: bruke
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven gjennomfører et kort eller fullt feltarbeid i atmosfæren (albedo, værvarsling), havet
+      (tidevann, strøm, drift) eller kryosfæren (snøprofil, snøskredfare). Før feltdagen lager
+      gruppen en skriftlig risikovurdering der sannsynlighet og konsekvens gis tall fra 1 til 3,
+      og det beste tiltaket holder gruppen borte fra faren. Måleskjemaet føres med metadata og tid
+      i UTC.
+    tekst_elev: >-
+      Det viktigste i et feltarbeid er at alle kommer trygt hjem. Før du drar, lager gruppen en risikovurdering.
+      Ute fører du måleskjemaet med posisjon, tid og metadata.
+    doeme: >-
+      Gå aldri ut på isen før læreren har målt minst 10 cm stålis. Ved sjøen bruker alle redningsvest, og en
+      kajakktur flyttes til land ved kuling, altså middelvind fra 10,8 m/s.
+    misoppfatning: >-
+      Mange tror at en god svømmer klarer seg fint i kaldt vann. Men kuldesjokket gjør at også gode svømmere
+      gisper og mister kontrollen over pusten.
+    byggjer_paa: [representativitet-metadata]
+
+  - id: bearbeiding-visualisering
+    type: prosedyre
+    nivaa: 1
+    namn: "Bearbeide og visualisere data"
+    km: [km10]
+    kjerneelement: [feltarbeid, forskning]
+    verbnivaa: bruke
+    forkjennskap: {VG1: delvis, VG1-GFG1: ja, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Rådata endres aldri, og alt arbeid gjøres i en kopi eller i nye kolonner. Eleven gjør tiden
+      om til UTC, passer på desimaltegnet, kontrollerer dataene med en rask graf og merker
+      avvikere med kvalitetsflagg i stedet for å slette dem. Usikkerheten fra noen få målinger
+      anslås med halve variasjonsbredden, og grafen velges etter spørsmålet og sammenlignes med
+      andres data.
+    tekst_elev: >-
+      Når du kommer inn fra felt, rydder du dataene, regner ut usikkerheten og velger en graf som svarer på
+      spørsmålet ditt. Rådataene endrer du aldri, og en rar måling flagger du i stedet for å slette den.
+    doeme: >-
+      En gruppe på Bardufoss målte vannekvivalenten i snøen til 133, 141 og 131 mm og skrev
+      $135 \pm 5$ mm. seNorge hadde 195 mm, så forskjellen er ekte og må forklares.
+    misoppfatning: >-
+      Mange tror at en måling som ikke passer med de andre, er feil og kan fjernes. Men en avviker kan være det
+      mest interessante i hele datasettet, og å fjerne målinger fordi de ikke passer med hypotesen, er juks.
+    byggjer_paa: [datainnsamling-hms, maleusikkerhet-trend]
+
+  - id: presentasjon-refleksjon
+    type: prosedyre
+    nivaa: 2
+    namn: "Presentere resultatene og vurdere dem kritisk"
+    km: [km10]
+    kjerneelement: [feltarbeid, forskning]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: ja, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Svaret har tre deler, hva målingene viser (med tall, enhet og usikkerhet), hva de ikke
+      viser, og hvordan det presenteres ærlig. Eleven skiller resultat fra tolkning, drøfter
+      feilkilder konkret, skriver «hypotesen holder foreløpig» og velger rapport, poster, muntlig
+      presentasjon eller datasett. Kildekritikk hører med, blant annet primærkilder og at en
+      praterobot ikke er en kilde.
+    tekst_elev: >-
+      Svar på problemstillingen med tall og usikkerhet, si hva målingene ikke kan vise, og hold resultat og
+      tolkning fra hverandre. Til slutt vurderer du din egen metode konkret.
+    doeme: >-
+      En klasse ved Nygårdsbroene i Bergen målte at vannstanden sank 18 til 20 cm i timen fra kl. 08.30 til
+      11.20 UTC. Det er et resultat. At strømmen derfor var omtrent like sterk hele tiden, var en tolkning, og
+      målingene med epler som drev med strømmen, viste at den ikke holdt.
+    misoppfatning: >-
+      Mange tror at et feltarbeid har mislyktes hvis hypotesen ikke holder. Men et svar som viser at hypotesen
+      var feil, er like mye verdt, så lenge hypotesen ble laget før målingene og resultatet forklares ærlig.
+    byggjer_paa: [bearbeiding-visualisering]

@@ -1,0 +1,200 @@
+# Del I
+klynge: jorden-som-system
+namn: Jorden som system og geofaglig arbeidsmåte
+farge: "#3E8A5E"   # nordlysgrønn, fargen til delen i Jordens puls
+nodar:
+
+  # ---- Jordsystemene og vekselvirkningene mellom dem ----
+
+  - id: jordsystemene
+    type: omgrep
+    nivaa: 1
+    namn: "Jordsystemene"
+    km: [km01]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: ja, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Jorden deles i fem jordsystemer, eller sfærer, nemlig atmosfæren, hydrosfæren, kryosfæren,
+      geosfæren og biosfæren. Geofag 2 går i dybden på atmosfæren, havet og kryosfæren, og
+      geosfæren, ferskvannet og biosfæren tas bare med når de påvirker disse tre. Eleven skal
+      kunne avgrense sfærene og vite at grensene er en forenkling. Elever med Geofag 1 kjenner
+      sfærene fra før.
+    tekst_elev: >-
+      Jorden deles i fem sfærer, nemlig atmosfæren, hydrosfæren, kryosfæren,
+      geosfæren og biosfæren. I Geofag 2 lærer du mest om atmosfæren, havet og
+      kryosfæren, og om hvordan de andre sfærene påvirker dem.
+    doeme: >-
+      Havet dekker omtrent 71 % av jordoverflaten og er i snitt omtrent 3,8 km
+      dypt. Presser du hele atmosfæren sammen til samme tetthet som luften ved
+      havnivå, blir laget bare omtrent 8 km tykt.
+    misoppfatning: >-
+      Mange tror at havnivået stiger fordi havisen smelter. Havisen flyter
+      allerede i havet, så havnivået endrer seg nesten ikke når den smelter. Det
+      er isen på land, isbreer og innlandsis, som får havet til å stige.
+    byggjer_paa: []
+
+  - id: vekselvirkninger
+    type: forklaring
+    nivaa: 1
+    namn: "Vekselvirkninger med strømmer av energi, vann og karbon"
+    km: [km01]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: ja, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Sfærene er koblet sammen fordi energi, vann og karbon flytter seg mellom dem. Nesten all
+      energien kommer fra solen (solarkonstanten 1361 W/m²), og fordampning flytter latent varme
+      fra havet til atmosfæren. Karbonet har et raskt kretsløp (atmosfæren, havet og biosfæren) og
+      et langsomt (forvitring, kalkstein og vulkaner). Eleven skal gjøre rede for eksempler der én
+      sfære påvirker havet, atmosfæren eller kryosfæren.
+    tekst_elev: >-
+      Energi, vann og karbon flytter seg hele tiden mellom sfærene. Følger du
+      disse tre strømmene, kan du forklare hvordan en endring i én sfære får
+      følger i en annen.
+    doeme: >-
+      Keeling-kurven fra Mauna Loa viser at biosfæren puster. CO₂ i luften er
+      høyest om våren og lavest i september eller oktober, og forskjellen mellom
+      høyeste og laveste månedsmiddel er omtrent 5 til 6 ppm hvert år.
+    misoppfatning: >-
+      Mange tror at det er den store fotosyntesen som bremser økningen av CO₂ i
+      luften. Nesten like mye CO₂ går tilbake når plantene ånder og brytes ned.
+      Det som bremser, er nettoopptaket på land. Det er lite i forhold til de
+      naturlige strømmene, men tok likevel omtrent 31 % av utslippene i
+      2010–2019.
+    byggjer_paa: [jordsystemene, vannets-kretslop, karbon-i-naturen]
+
+  - id: tidsskalaer
+    type: omgrep
+    nivaa: 2
+    namn: "Tidsskalaer fra timer til millioner av år"
+    km: [km01, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Prosessene virker på tidsskalaer fra timer (tordenvær) og dager (lavtrykk) til omtrent tusen
+      år (en runde for dypvannet) og millioner av år (platetektonikk). Vær og klima skilles på
+      tidsskala, og klima er ofte gjennomsnittet over 30 år. Oppholdstid er hvor lenge et stoff i
+      snitt blir i et lager. Eleven skal lese en logaritmisk tidsakse og skille oppholdstiden til
+      et molekyl fra hvor lenge et utslipp virker.
+    tekst_elev: >-
+      Noe i jordsystemene skjer på timer, annet tar millioner av år. Oppholdstiden
+      sier hvor lenge for eksempel et vannmolekyl i snitt blir i atmosfæren eller
+      havet før det flytter seg videre.
+    doeme: >-
+      Et vannmolekyl blir i snitt omtrent ti dager i atmosfæren, men 3200 år i
+      havet og 20 000 år i innlandsisen i Antarktis.
+    misoppfatning: >-
+      Mange tror at havet reagerer tregt fordi vannet blir der i 3200 år i
+      snitt. Oppholdstiden sier bare hvor lenge molekylene blir. Tregheten
+      kommer av at havet har stor varmekapasitet og blandes langsomt.
+    byggjer_paa: [jordsystemene]
+
+  - id: tilbakekobling
+    type: omgrep
+    nivaa: 1
+    namn: "Positive og negative tilbakekoblinger"
+    km: [km01, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      En tilbakekobling er en sløyfe der en endring påvirker andre deler av systemet, som virker
+      tilbake på den første. Positiv forsterker og negativ demper, uansett hvilken vei endringen
+      går, og fortegnet sier ingenting om bra eller dårlig. Eksempler er is-albedo, vanndamp,
+      permafrost og Planck-tilbakekoblingen, den sterkeste, som er negativ. Eleven skal skille
+      pådriv fra tilbakekobling og telle fortegn rundt en sløyfe.
+    tekst_elev: >-
+      En positiv tilbakekobling forsterker en endring, og en negativ demper den.
+      Positiv betyr ikke bra. Is-albedo-tilbakekoblingen er positiv både når det
+      blir varmere, og når det blir kaldere.
+    doeme: >-
+      Nysnø kan reflektere opptil 90 % av sollyset, mens åpent hav bare
+      reflekterer 6 til 10 %. Is-albedo-tilbakekoblingen er en viktig grunn til
+      at Arktis har blitt varmet opp nesten fire ganger så raskt som jorden som
+      helhet siden 1979.
+    misoppfatning: >-
+      Mange tror at is-albedo-tilbakekoblingen blir negativ når det blir kaldere,
+      fordi temperaturen synker. Den er fortsatt positiv, for mer is gir høyere
+      albedo og enda mer nedkjøling. Positiv og negativ sier bare om endringen
+      forsterkes eller dempes.
+    byggjer_paa: [vekselvirkninger]
+
+  # ---- Fra geofaglig observasjon til kunnskap ----
+
+  - id: problemstilling-plan
+    type: prosedyre
+    nivaa: 1
+    namn: "Fra undring til problemstilling og plan"
+    km: [km10]
+    kjerneelement: [feltarbeid, forskning]
+    verbnivaa: bruke
+    forkjennskap: {VG1: delvis, VG1-GFG1: ja, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      En problemstilling er et avgrenset spørsmål som kan besvares med data og sier hva, hvor og
+      når. En hypotese er en begrunnet forventning som kan falsifiseres. Planen sier hva som skal
+      måles, hvor, når, hvor ofte, med hva og hvem som gjør hva, og hvilke data fra andre som skal
+      brukes. Feltarbeidet følger de ni trinnene i undersøkelsessyklusen.
+    tekst_elev: >-
+      Et feltarbeid starter med at du undrer deg. Så gjør du undringen om til en problemstilling som sier hva,
+      hvor og når, skriver en begrunnet hypotese og lager en plan før du går ut.
+    doeme: >-
+      «Er sjøen fin å bade i?» kan ikke måles, og «Blir det kaldere om vinteren nå?» er for stort. «Hvor mange
+      cm snø ligger det på engen ved skolen i første uke av april, sammenlignet med tidligere år?» sier hva,
+      hvor og når og kan sammenlignes med andre data.
+    misoppfatning: >-
+      Mange tror at det er turen ut som er feltarbeidet. Men i et feltarbeid tar du selv de faglige valgene, og
+      ute gjør du bare én av fire ting kompetansemålet ber om. Du skal også bearbeide, tolke og presentere
+      dataene.
+    byggjer_paa: [feltarbeid-geografi]
+
+  - id: representativitet-metadata
+    type: omgrep
+    nivaa: 2
+    namn: "Posisjon, tid, representativitet og metadata"
+    km: [km10]
+    kjerneelement: [feltarbeid]
+    verbnivaa: bruke
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Georefererte data har posisjon (breddegrad og lengdegrad eller UTM med sone, høyde eller
+      dybde) og tid, helst i UTC. Representativitet sier hvor godt en måling beskriver et større
+      område eller en lengre tid, og spørsmålet avgjør om stedet er godt valgt. Metadata svarer på
+      hva, hvor, når, hvordan og av hvem, og avslører for eksempel stasjonsflytting i lange
+      serier.
+    tekst_elev: >-
+      En måling uten posisjon, tid og metadata kan ingen bruke, heller ikke du selv. Skriv ned hva, hvor, når,
+      hvordan og av hvem, og tenk over hva målingen din er representativ for.
+    doeme: >-
+      Måler du kl. 15 norsk tid i begynnelsen av september, er det sommertid, og klokken er 13 UTC. MET måler
+      temperaturen mer enn 10 m fra bygninger, parkeringsplasser og vann, og over naturlig og lav vegetasjon.
+    misoppfatning: >-
+      Mange tror at en måling gjelder hele området, for eksempel at temperaturen ved bryggen er temperaturen i
+      fjorden. Men en måling er representativ for noe bestemt, og ved en elveos kan sjøen være flere grader
+      kaldere enn ute på en odde like ved.
+    byggjer_paa: [problemstilling-plan]
+
+  - id: maleusikkerhet-trend
+    type: omgrep
+    nivaa: 1
+    namn: "Måleusikkerhet, trender og avvik"
+    km: [km10, km06]
+    kjerneelement: [feltarbeid, forskning]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Alle målinger har usikkerhet. Systematiske feil rettes med kalibrering, mens tilfeldige feil
+      blir mindre med flere målinger. To målinger er bare forskjellige hvis forskjellen er større
+      enn usikkerhetene til sammen. Et avvik er målt verdi minus normalen (1991–2020), og en trend
+      er den langsiktige retningen. Eleven skal kjenne håndplukking av korte perioder.
+    tekst_elev: >-
+      Ingen måling er helt nøyaktig, så du skriver usikkerheten sammen med tallet. Et avvik viser hvor mye
+      varmere eller kaldere det var enn normalt, og en trend viser retningen over mange år.
+    doeme: >-
+      Januar 2026 var den kaldeste januar i Norge siden 2010, 4,4 °C under normalen. Likevel er trenden for
+      Norge omtrent 0,1 °C per tiår fra 1901 til 2024 og omtrent 0,4 °C per tiår i perioden 1991–2020.
+    misoppfatning: >-
+      Mange tror at mange målinger fjerner alle feil. Men middelverdien jevner bare ut de tilfeldige feilene.
+      Et termometer som alltid viser 0,7 °C for mye, viser fortsatt for mye etter hundre målinger.
+    byggjer_paa: [grafer-og-statistikk]

@@ -1,0 +1,425 @@
+# Del VII
+klynge: mennesket-i-jordsystemene
+namn: Mennesket i jordsystemene
+farge: "#C0455C"   # korall, fargen til delen i Jordens puls
+nodar:
+
+  # ---- Konsekvenser, utslippskutt og tilpasning ----
+
+  - id: konsekvenser
+    type: forklaring
+    nivaa: 1
+    namn: "Konsekvenser for enkeltmennesker, samfunn og økosystemer"
+    km: [km08]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Konsekvensene avhenger av hvor mye det blir varmere, av hvem og hva som rammes, og av hvor
+      sårbare de er. Eleven skal kunne drøfte konsekvenser for økosystemer (arter som flytter seg,
+      ryper og islag, marine hetebølger, havforsuring, korallbleking), for mennesker (helse, mat,
+      vann) og for Arktis og Norge, og veie hvem som får fordelene, og hvem som bærer tapene.
+    tekst_elev: >-
+      Klimaendringene rammer ulikt. Det kommer an på hvor mye det blir varmere, hvem som bor der, og hvor godt de
+      kan beskytte seg. Noen kan også få fordeler, for eksempel lengre vekstsesong.
+    doeme: >-
+      Vekstsesongen i Oslo økte fra 193 dager i 1961–1990 til 206 dager i 1991–2020, og i Tromsø fra 132 til
+      144 dager. Det kan gi større avlinger, men rypen sitter oftere hvit på bar mark og blir lett å se for
+      kongeørn og jaktfalk.
+    misoppfatning: >-
+      Mange tror at et par grader varmere bare betyr litt mildere vær. Men en liten endring i middeltemperaturen
+      gir mange flere varme ekstremer og flytter grensene for hvor arter kan leve og hvor det kan dyrkes mat.
+    byggjer_paa: [scenarier-prognoser, klima-natur-samfunn]
+
+  - id: havnivastigning
+    type: forklaring
+    nivaa: 1
+    namn: "Havnivåstigning"
+    km: [km08, km06]
+    kjerneelement: [jordsystemer, mennesket]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Havet stiger av termisk ekspansjon og fordi is på land smelter. Fra 1971 til 2018 sto
+      termisk ekspansjon for omtrent halvparten. Det relative havnivået langs kysten avhenger også
+      av landheving etter siste istid og av at havet nær en innlandsis som mister masse, synker.
+      Eleven skal kunne forklare hvorfor havet langs norskekysten ventes å stige 40 til 70 %
+      mindre enn globalt.
+    tekst_elev: >-
+      Havet stiger fordi havvannet blir varmere og utvider seg, og fordi isbreer og innlandsiser smelter. Langs
+      kysten teller også at landet hever seg. Så havet kan synke i forhold til land i Oslo og stige i Bergen.
+    doeme: >-
+      Vannstandsmålerne i Bergen, Stavanger og Vardø viser at havet stiger i forhold til land, mens det synker
+      i Oslo og Narvik, der landet fortsatt hever seg raskere. Med høye utslipp (SSP3-7.0) er beste estimat
+      omtrent 36 cm stigning langs norskekysten fra 1995–2014 til 2100.
+    misoppfatning: >-
+      Mange tror at smeltevann fra Grønland får havet i Norge til å stige mest, fordi Grønland ligger nærmest.
+      Men havet nær en innlandsis som smelter, stiger minst, fordi isen trekker mindre på havet og jordskorpen
+      hever seg.
+    byggjer_paa: [massebalanse, isbremmer, varmeutveksling-hav, prosent-standardform-enheter]
+
+  - id: vippepunkter
+    type: omgrep
+    nivaa: 1
+    namn: "Vippepunkter"
+    km: [km08, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Et vippepunkt er en terskel der en liten ekstra endring setter i gang selvforsterkende
+      prosesser, og den nye tilstanden kan vare selv om pådrivet blir mindre igjen. Eleven skal
+      kjenne eksempler (Grønlandsisen, Vest-Antarktis, permafrost, korallrev, Amazonas,
+      omveltningssirkulasjonen) og vurdere usikkerheten. FNs klimapanel har middels tillit til at
+      omveltningssirkulasjonen ikke kollapser brått før 2100.
+    tekst_elev: >-
+      Noen deler av klimasystemet kan vippe over i en ny tilstand når de blir presset langt nok. Da fortsetter
+      endringen av seg selv, og den er nesten umulig å snu, selv om oppvarmingen blir mindre igjen.
+    doeme: >-
+      For innlandsisen på Grønland er beste estimat at vippepunktet ligger ved omtrent 1,5 °C global
+      oppvarming, med et usikkerhetsintervall fra 0,8 til 3 °C. Smelter all isen, stiger havet omtrent 7 m,
+      over hundrevis til tusenvis av år.
+    misoppfatning: >-
+      Mange tror at et vippepunkt er det samme som en positiv tilbakekobling. Men et vippepunkt krever også at
+      den nye tilstanden består når pådrivet blir mindre igjen. Det er ikke nok å skru oppvarmingen tilbake til
+      der endringen begynte.
+    byggjer_paa: [tilbakekobling, termohalin-sirkulasjon]
+
+  - id: utslippskutt
+    type: forklaring
+    nivaa: 1
+    namn: "Hvordan utslipp kan reduseres"
+    km: [km08]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Oppvarmingen avhenger av de samlede CO₂-utslippene. Det gjenværende karbonbudsjettet sier
+      hvor mye mer som kan slippes ut før en grense, og temperaturen stiger til utslippene er
+      netto null. Eleven skal kjenne de viktigste tiltakene (fornybar energi og elektrifisering,
+      mindre energibruk, metan, skog og myr, forbruk, karbonfangst) og vurdere dem etter miljø,
+      økonomi og rettferdighet.
+    tekst_elev: >-
+      Så lenge det slippes ut mer CO₂ enn det som fjernes, blir det varmere. Karbonbudsjettet sier hvor mye CO₂
+      som kan slippes ut før oppvarmingen når en bestemt grense.
+    doeme: >-
+      FNs klimapanel regnet ut at det var 500 milliarder tonn CO₂ igjen fra starten av 2020 for 50 % sjanse til
+      å holde oppvarmingen under 1,5 °C. Fra 2020 til 2025 slapp verden ut omtrent 250 milliarder tonn, og den
+      nyeste beregningen gir bare omtrent 130 milliarder tonn igjen fra starten av 2026.
+    misoppfatning: >-
+      Mange tror at oppvarmingen stopper når utslippene går ned. Men så lenge utslippene er større enn null,
+      øker CO₂-mengden i atmosfæren, slik vannet i et badekar stiger selv om kranen er skrudd halvveis igjen.
+    byggjer_paa: [scenarier-prognoser]
+
+  - id: klimatilpasning
+    type: forklaring
+    nivaa: 1
+    namn: "Klimatilpasning lokalt og globalt"
+    km: [km08, km11]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Tilpasning virker på konsekvensene, ofte raskt og lokalt, ved å minske faren, eksponeringen
+      eller sårbarheten (vern, sterkere bygg, naturbaserte løsninger, planlegging, varsling).
+      Eleven skal kunne vurdere tiltak, kjenne feiltilpasning og grensene for tilpasning, og vite
+      at norske kommuner planlegger etter et høyt utslippsscenario.
+    tekst_elev: >-
+      Klimatilpasning gjør samfunn og natur bedre rustet til klimaet som allerede er på vei. Et godt tiltak
+      minsker faren, hvor mange som er utsatt for den, eller hvor hardt de rammes, uten å flytte risikoen
+      til andre eller til senere.
+    doeme: >-
+      Mange kommuner håndterer overvann i tre trinn. Små regnskyll skal synke ned der de faller, for eksempel i
+      grønne tak og regnbed, større regnskyll holdes igjen i dammer og parker, og de største ledes i trygge
+      flomveier bort fra husene.
+    misoppfatning: >-
+      Mange tror at en mur eller en flomvoll alltid er den tryggeste tilpasningen. Men bygges det mange nye hus
+      bak vollen, øker eksponeringen, og en høfde som beskytter én strand, kan få stranden ved siden av til å
+      vaskes bort.
+    byggjer_paa: [konsekvenser, risiko]
+
+  - id: klimamanipulasjon
+    type: omgrep
+    nivaa: 2
+    namn: "Klimamanipulasjon"
+    km: [km08]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Klimamanipulasjon er store, planlagte inngrep i klimasystemet, enten karbonfjerning (skog,
+      myr, direkte fangst fra luften) eller endring av strålingsbalansen (svoveldioksid i
+      stratosfæren, lysere skyer). Eleven skal vurdere fordeler mot risiko, som endret nedbør,
+      fortsatt havforsuring, rask oppvarming ved brå stans og hvem som skal bestemme. Fangst fra
+      en fabrikkpipe er utslippskutt, ikke karbonfjerning.
+    tekst_elev: >-
+      Klimamanipulasjon er å gripe inn i klimasystemet med vilje, enten ved å hente CO₂ ut av luften eller ved å
+      få jorden til å reflektere mer sollys. Metodene kan dempe oppvarmingen, men har risiko, og å reflektere
+      mer sollys stopper ikke havforsuringen.
+    doeme: >-
+      Pinatubo-utbruddet i 1991 sendte svoveldioksid opp i stratosfæren, og jorden ble kaldere i noen år
+      etterpå. Den mest omtalte metoden etterligner dette med fly som sprer svoveldioksid, som blir til små
+      dråper som reflekterer sollys.
+    misoppfatning: >-
+      Mange tror at klimamanipulasjon kan løse klimaproblemet uten at utslippene kuttes. Men å endre
+      strålingsbalansen skjuler bare oppvarmingen så lenge tiltaket pågår, og CO₂-mengden og havforsuringen er
+      de samme.
+    byggjer_paa: [stralingspadriv]
+    forvekslast_med: [utslippskutt]
+
+  - id: individ-og-samfunn
+    type: forklaring
+    nivaa: 2
+    namn: "Hva enkeltmennesket kan gjøre, og hva samfunnet må gjøre"
+    km: [km08]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal skille territorielle og forbruksbaserte utslipp, kjenne de tre typene personlige
+      valg (unngå, bytte, forbedre) og samfunnets virkemidler (avgifter og kvoter, påbud, støtte,
+      planlegging, avtaler) og drøfte ansvar ut fra klimarettferdighet og rettferdig omstilling.
+      Enkeltmennesket og samfunnet avhenger av hverandre.
+    tekst_elev: >-
+      Du kan unngå, bytte eller forbedre det du bruker, men du kan ikke ta toget hvis det ikke går tog.
+      Det enkeltmennesket kan gjøre, avhenger av hva samfunnet legger til rette for, og ansvaret må også
+      fordeles mellom land.
+    doeme: >-
+      I 2024 slapp en innbygger i Norge ut omtrent 6,6 tonn CO₂ fra fossilt brensel og sement, mens en person i
+      Etiopia slapp ut litt over 0,1 tonn. Gjennomsnittet i verden var 4,7 tonn.
+    misoppfatning: >-
+      Mange tror at det ikke spiller noen rolle hva Norge gjør, fordi Norge står for så liten del av
+      utslippene. Men oppvarmingen kommer fra summen av mange små deler, og per innbygger slipper Norge ut mer
+      enn gjennomsnittet i verden.
+    byggjer_paa: [utslippskutt, klimatilpasning]
+
+  # ---- Energi fra hav og atmosfære ----
+
+  - id: vindkraft
+    type: forklaring
+    nivaa: 2
+    namn: "Vindkraft på land og til havs"
+    km: [km09]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Effekten i vinden er $P = \tfrac{1}{2}\rho A v^3$, så dobbelt så sterk vind gir åtte ganger
+      så mye effekt. Eleven skal skille effekt (MW) og energi (MWh), bruke kapasitetsfaktoren
+      (rundt 30–38 % for vindkraft i Norge) og veie vindkraft på land (billig, men tar natur og
+      beiteland, som i Fosen-saken) mot havvind (mer og jevnere vind, men dyrere, særlig
+      flytende).
+    tekst_elev: >-
+      Vindkraft er sol som har blitt til vind. Effekten øker med vindfarten i tredje potens, men en turbin gir
+      full effekt bare en del av tiden. Vindkraft på land er billigere, men tar natur, mens havvind har mer og
+      jevnere vind, men er dyrere.
+    doeme: >-
+      Fosen Vind i Trøndelag har 277 turbiner og produserer omtrent 3,4 TWh i året. I 2021 kom Høyesterett
+      fram til at utbyggingen krenket reineiernes rett til å utøve sin kultur, og konsesjonene for Storheia
+      og Roan var ugyldige.
+    misoppfatning: >-
+      Mange tror at en vindturbin på 3 MW gir 3 MW hele tiden. Men 3 MW er det høyeste turbinen kan gi, og med
+      en kapasitetsfaktor på 35 % gir den i snitt omtrent 1 MW.
+    byggjer_paa: [vindbeltene]
+
+  - id: havenergi
+    type: forklaring
+    nivaa: 2
+    namn: "Bølgekraft, tidevannskraft og havstrømkraft"
+    km: [km09]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Havenergi hentes fra bølger, tidevann, havstrømmer og forskjeller i temperatur eller
+      salinitet. Eleven skal kunne veie fordeler og ulemper. Bølgene har mye energi, men varierer
+      mye og gir store stormlaster. Tidevannet kan regnes ut langt fram, men snur omtrent hver
+      sjette time, og i Norge er bare turbiner i sterke tidevannsstrømmer aktuelle. Teknologien er
+      lite moden.
+    tekst_elev: >-
+      Vinden lager bølger, og månen og solen lager tidevann. Begge deler kan gi strøm, men teknologien er
+      lite moden, så havenergi gir svært lite strøm i dag, selv om det er enormt mye energi i havet.
+    doeme: >-
+      I 2024 kom det i snitt 48 kW per meter bølgefront inn mot kysten vest for Stad, mot bare 9 kW per meter i
+      Skagerrak. I Saltstraumen ved Bodø går tidevannsstrømmen i snitt omtrent 3,6 m/s.
+    misoppfatning: >-
+      Mange tror at tidevannskraft og bølgekraft er det samme. Men bølgene kommer fra vinden, mens tidevannet
+      kommer fra månen og solen og kan regnes ut mange år fram i tiden.
+    byggjer_paa: [bolger-tidevann]
+
+  - id: sol-og-vannkraft
+    type: forklaring
+    nivaa: 2
+    namn: "Sol- og vannkraft"
+    km: [km09]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Vannkraft fra magasiner er regulerbar og kan jevne ut vind- og solkraft, som følger været.
+      Magasinene fylles av nedbør og snøsmelting fra lavtrykkene. Solkraft er best i ørkenene i
+      subtropene og gir lav kapasitetsfaktor i Norge (rundt 10 %), men produserer mest om
+      sommeren. Eleven bruker dette som grunnlag for å drøfte energimiksen.
+    tekst_elev: >-
+      Vannmagasinene virker som et batteri som lades av regn og snø. Når det blåser mye, kan vannkraftverkene
+      spare vann. Solkraft og vindkraft utfyller hverandre, fordi de produserer mest på ulike tider av året.
+    doeme: >-
+      Norge har litt over 1800 vannkraftverk, som lager omtrent 90 % av strømmen. Magasinene kan lagre vann som
+      tilsvarer omtrent 87 TWh, som er mer enn halvparten av all magasinkapasiteten i Europa.
+    misoppfatning: >-
+      Mange tror at vannkraften gir like mye strøm hvert år, uavhengig av været. Men produksjonen har variert
+      mellom 105 og 145 TWh fra år til år, fordi nedbøren varierer.
+    byggjer_paa: [innstraling-breddegrad, vannets-kretslop]
+
+  - id: baerekraftsvurdering
+    type: prosedyre
+    nivaa: 1
+    namn: "Bærekraftsvurdering av energiressurser nasjonalt og globalt"
+    km: [km09]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      En bærekraftig løsning må virke for miljøet, være økonomisk mulig og være rettferdig for dem
+      den berører. Eleven skal drøfte energi fra hav og atmosfære etter klima, natur, økonomi og
+      mennesker, og skille Norge, der strømmen allerede er nesten helt fornybar og ny kraft skal
+      erstatte fossil energi, fra verden, der over halvparten av strømmen kommer fra kull, gass og
+      olje.
+    tekst_elev: >-
+      Fornybar betyr bare at kilden ikke tar slutt. Om den er bærekraftig, kommer an på hvor og hvordan den
+      bygges. Du veier klima, natur, økonomi og mennesker mot hverandre og spør hvem som får fordelene.
+    doeme: >-
+      På Fosen fikk samfunnet fornybar strøm, mens reineierne mistet beiteland. I Norge er vindkraft på land
+      billig, men tar natur, mens flytende havvind tar mindre natur, men koster omtrent tre ganger så mye.
+    misoppfatning: >-
+      Mange tror at fornybar energi alltid er bærekraftig. Men en vindpark kan ødelegge natur og beiteland, og
+      et saltkraftverk kan ta et elvedelta.
+    byggjer_paa: [vindkraft, havenergi, sol-og-vannkraft, utslippskutt]
+
+  # ---- Naturfarer i atmosfæren, havet og kryosfæren ----
+
+  - id: risiko
+    type: omgrep
+    nivaa: 1
+    namn: "Risiko, sannsynlighet og konsekvens"
+    km: [km11]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: ja, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Risiko er sannsynligheten for en uønsket hendelse sammen med konsekvensene. Den kan deles i
+      fare, eksponering og sårbarhet, og delingen viser hvor tiltak virker. Eleven skal bruke
+      returperiode og returnivå, også for høy vannstand, lese farevarslene som en risikomatrise
+      med farenivå og sannsynlighet, og vurdere varsling, forebygging og forvaltning (MET, NVE,
+      Kartverket, kommunene).
+    tekst_elev: >-
+      Risiko handler både om hvor sannsynlig noe er og hvor ille det blir. Fargen på et farevarsel sier noe om
+      begge deler. Et tiltak kan minske faren, hvor mange som er utsatt for den, eller hvor hardt de rammes.
+    doeme: >-
+      Før ekstremværet Amy i oktober 2025 sendte MET først et gult farevarsel. Dagen etter ble det oransje for
+      Rogaland og deler av Sør-Vestland, med samme farenivå, fordi meteorologene var blitt sikrere på at vinden
+      ville komme.
+    misoppfatning: >-
+      Mange tror at en 100-årsflom ikke kan komme igjen før det har gått hundre år. Men sannsynligheten er 1 %
+      hvert år, uansett hva som skjedde året før, så det kan komme to på rad.
+    byggjer_paa: [naturkatastrofer]
+
+  - id: ekstremvaer
+    type: forklaring
+    nivaa: 1
+    namn: "Storm, ekstremnedbør, hetebølger og tørke"
+    km: [km11]
+    kjerneelement: [jordsystemer, mennesket]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal kunne forklare hvilke værsystemer som gir storm og vindkast, regn fra fronter og
+      atmosfæriske elver, styrtregn fra byger, lyn og hagl, hetebølger og tørke fra blokkerende
+      høytrykk, og hvilke skader de gir. Hva som er ekstremt, avhenger av stedet, og grensene for
+      farevarsel er satt etter hva stedet er vant til.
+    tekst_elev: >-
+      Storm, styrtregn, hetebølger og tørke kommer fra værsystemer du kjenner, som lavtrykk, byger og
+      høytrykk som blir liggende. Hva som er ekstremt, avhenger av hva folk, hus og skog på stedet er vant til.
+    doeme: >-
+      Sommeren 2018 hadde Oslo 47 dager med 27 °C eller mer. I snitt var det 8,9 slike dager i året i
+      1991–2020, mot 5,7 i 1961–1990. Samme sommer ga ekstrem tørke, avlingssvikt og rekordmange skogbranner.
+    misoppfatning: >-
+      Mange tror at hetebølger ikke er farlige i Norge. Men hete er farligst for spedbarn, eldre og syke og for
+      dem som jobber ute, og hetebølger kommer oftere.
+    byggjer_paa: [ekstratropisk-lavtrykk, hoytrykk-blokkering, bygeskyer-torden]
+
+  - id: stormflo
+    type: forklaring
+    nivaa: 1
+    namn: "Stormflo"
+    km: [km11]
+    kjerneelement: [jordsystemer, mennesket]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Stormflo er det været løfter havet over tidevannet. Lavt lufttrykk løfter havet omtrent 1 cm
+      per hPa, og vind og ekmantransport stuer vannet opp mot kysten. Vannstanden blir høyest når
+      stormflo og springflo kommer samtidig, og i grunne områder og innerst i fjorder. Eleven skal
+      kunne forklare bidragene fra lufttrykk, vind og tidevann.
+    tekst_elev: >-
+      Ved stormflo løfter lavt lufttrykk og pålandsvind havet over det tidevannet ville gitt. Kommer stormfloen
+      samtidig med springflo, kan havet nå langt opp på land.
+    doeme: >-
+      Rekorden i Bergen er 150 cm over middelvann 27. februar 1990, og ekstremværet Elsa ga 149 cm i 2020.
+      Forskjellen mellom vannstanden som kommer hvert år, og den som kommer hvert 200. år, er bare omtrent
+      35 cm i Bergen.
+    misoppfatning: >-
+      Mange tror at stormflo og springflo er det samme. Men springflo er tidevann, som kommer når månen og solen
+      trekker i samme retning, mens stormflo er det været legger til.
+    byggjer_paa: [bolger-tidevann, lufttrykk, ekstratropisk-lavtrykk, ekmantransport]
+
+  - id: skred-kryosfaeren
+    type: forklaring
+    nivaa: 2
+    namn: "Snøskred, sørpeskred, isras og jøkullaup"
+    km: [km11]
+    kjerneelement: [jordsystemer, mennesket]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Snøskred løsner vanligvis i fjellsider brattere enn omtrent 30°, som løssnøskred eller
+      flakskred, og faren øker med nysnø, fokksnø, rask oppvarming, regn og svake lag. Sørpeskred
+      kan løsne i slakt terreng. Eleven skal også kunne forklare isras og brekollaps fra
+      hengebreer, jøkullaup fra bredemte sjøer og fjellskred der permafrosten tiner.
+    tekst_elev: >-
+      Når snø, vann og is kommer i bevegelse, kan det gå skred og plutselige flommer. Været avgjør mye av
+      faren, for eksempel mye nysnø, vind som samler snø i leheng, eller regn på snøen.
+    doeme: >-
+      Fra 1995 til 2024 omkom 167 mennesker i snøskredulykker i Norge, sørpeskred og skavlfall medregnet. Ni av
+      dem omkom i sørpeskred.
+    misoppfatning: >-
+      Mange tror at snøskred og sørpeskred bare går i bratt terreng. Men sørpeskred kan løsne i slakt terreng
+      og gå langt, og et snøskred kan gå langt ut i slakt terreng nedenfor en bratt fjellside.
+    byggjer_paa: [kryosfaerens-deler]
+
+  - id: klima-og-naturfarer
+    type: forklaring
+    nivaa: 1
+    namn: "Hvordan klimaendringer endrer naturfarene"
+    km: [km11]
+    kjerneelement: [mennesket]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Luften kan holde omtrent 7 % mer vanndamp per grad, og hele temperaturfordelingen flytter
+      seg. Eleven skal drøfte at noen farer øker (hete, styrtregn, høy vannstand, steinsprang der
+      permafrosten tiner), mens andre minker (kuldebølger, snøskred i lavlandet), og at tilliten
+      varierer. Stormflo er sikrest fordi havet stiger, mens stormene er minst sikre. Sammensatte
+      hendelser gir ofte de største skadene.
+    tekst_elev: >-
+      Et varmere klima gjør noen naturfarer større og andre mindre. Hete, styrtregn og høy vannstand blir
+      vanligere, mens kuldebølger blir sjeldnere. Forskerne er sikrest på stormflo, fordi havet stiger, og
+      lite sikre på stormene.
+    doeme: >-
+      I Bergen er beste estimat at havet stiger 51 cm fra 1995–2014 til 2100 med høye utslipp (SSP3-7.0), med
+      et usikkerhetsintervall fra 26 til 81 cm. Bare noen få desimeter stigning er nok til at dagens
+      200-årsnivå blir nådd hvert år mange steder langs kysten.
+    misoppfatning: >-
+      Mange tror at klimaendringene gir mer av alle typer ekstremvær overalt. Men i Norge blir det færre
+      kuldebølger og færre snøskred i lavlandet, og hvor sikre forskerne er, varierer mye fra fare til fare.
+    byggjer_paa: [risiko, ekstremvaer, scenarier-prognoser, havnivastigning, stormflo, skred-kryosfaeren]

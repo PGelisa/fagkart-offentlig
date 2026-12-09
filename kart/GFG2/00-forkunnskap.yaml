@@ -1,0 +1,335 @@
+# Forkunnskaper for Geofag 2. Verdiene gjelder det eleven har møtt før Geofag 2.
+# VG1 = naturfag vg1, geografi og matematikk 1P eller 1T, med grunnskolen (kravet, alle elever).
+# VG1-GFG1 og VG1-FYS1 = i tillegg Geofag 1 eller Fysikk 1 (ikke krav, men støtte).
+# Kontrolleres mot kjelder/NAT.md, NAT10.md, MAT10.md, 1P.md, 1T.md, GEO.md, GFG1.md og FYS1.md.
+klynge: forkunnskap
+namn: Forkunnskaper
+nodar:
+
+  - id: temperatur-og-varme
+    type: omgrep
+    nivaa: 1
+    namn: "Temperatur, varme og energi"
+    forkunnskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: ja}
+    sist_sett: "10. trinn"
+    tekst_laerar: >-
+      Sjekk at elevene skiller temperatur (hvor varmt noe er) fra varme (energi som flyttes fra
+      varmt til kaldt), kan regne mellom kelvin og grader celsius og kjenner faseovergangene.
+      Naturfag 10. trinn har energibevaring og energikvalitet. Geofag 2 trenger dette i
+      strålingen, i tettheten til luft og sjøvann og i latent varme. Kelvin og latent varme er
+      ofte nytt. Elever med Fysikk 1 kjenner temperatur og varme fra før.
+    tekst_elev: >-
+      Temperatur sier hvor varmt noe er, og varme er energi som flytter seg fra
+      varmt til kaldt. I Geofag 2 regner du ofte i kelvin, og 0 °C er 273,15 K.
+    doeme: >-
+      Gjennomsnittstemperaturen ved jordoverflaten er 288 K. Det er
+      $288 - 273{,}15 = 14{,}85$, altså omtrent 15 °C.
+    misoppfatning: >-
+      Mange tror at vann som fordamper, eller is som smelter, må bli varmere når
+      det tar opp energi. Energien går med til faseovergangen, uten at
+      temperaturen endrer seg.
+
+  - id: elektromagnetisk-straling
+    type: omgrep
+    nivaa: 1
+    namn: "Elektromagnetisk stråling og bølgelengde"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "naturfag vg1"
+    tekst_laerar: >-
+      Sjekk at elevene vet at elektromagnetisk stråling er energi som går som
+      bølger, også gjennom tomt rom, og at ultrafiolett stråling, synlig lys og
+      infrarød stråling er samme type stråling med ulik bølgelengde. Naturfag vg1
+      la vekt på helseeffekter og ioniserende stråling. Geofag 2 trenger spekteret
+      og at temperaturen bestemmer strålingen.
+    tekst_elev: >-
+      Lys og varmestråling er elektromagnetisk stråling, altså energi som går som
+      bølger og kan gå gjennom tomt rom. Ultrafiolett stråling, synlig lys og
+      infrarød stråling har ulik bølgelengde.
+    doeme: >-
+      Synlig lys har bølgelengder fra omtrent 0,40 til 0,76 mikrometer. Infrarød
+      stråling, som du kjenner som varme, har lengre bølgelengde.
+    misoppfatning: >-
+      Mange tror at infrarød stråling er varme og synlig lys bare er lys. Begge er
+      elektromagnetisk stråling, og begge varmer det som absorberer dem.
+
+  - id: tetthet-og-oppdrift
+    type: omgrep
+    nivaa: 1
+    namn: "Tetthet og oppdrift"
+    forkunnskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    sist_sett: "10. trinn"
+    tekst_laerar: >-
+      Sjekk at elevene vet at tetthet er masse per volum, $\rho = m/V$, målt i
+      kg/m³, og at noe med lavere tetthet enn omgivelsene får oppdrift og stiger.
+      Geofag 2 bygger på dette når varm luft stiger, og når kaldt og salt sjøvann
+      synker. Mange elever har bare møtt tetthet i enkle forsøk og har ikke koblet
+      den til temperatur og salinitet.
+    tekst_elev: >-
+      Tetthet er masse per volum. Noe med lavere tetthet enn omgivelsene blir
+      presset opp, slik en badeball i vann blir det.
+    doeme: >-
+      Luft ved bakken har en tetthet på rundt 1,2 kg/m³, og sjøvann har rundt
+      1027 kg/m³.
+    misoppfatning: >-
+      Mange tror at alt vann har høyest tetthet ved 4 °C. Det gjelder
+      ferskvann, og det er grunnen til at innsjøer fryser fra overflaten.
+      Sjøvann får høyere tetthet helt ned til frysepunktet, rundt minus 1,9
+      °C.
+
+  - id: kraft-og-bevegelse
+    type: omgrep
+    nivaa: 2
+    namn: "Kraft og bevegelse"
+    forkunnskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: ja}
+    sist_sett: "10. trinn"
+    tekst_laerar: >-
+      Sjekk at elevene vet at en kraft kan endre farten eller retningen til noe
+      som beveger seg, og at det fortsetter rett fram med samme fart når ingen
+      kraft virker. Trykk er kraft per flate. Geofag 2 trenger dette for
+      trykkgradientkraften, corioliskraften, friksjonen og tidevannet. At kraft
+      per kilogram er akselerasjon, er nytt for mange. Elever med Fysikk 1 kjenner
+      Newtons lover fra før.
+    tekst_elev: >-
+      En kraft kan sette noe i bevegelse, bremse det eller endre retningen. Uten
+      krefter fortsetter noe som beveger seg, rett fram med samme fart.
+    doeme: >-
+      Lufttrykket ved havnivå er omtrent 1013 hPa. Det er som om drøyt 10 tonn
+      luft presser på hver kvadratmeter av bakken.
+    misoppfatning: >-
+      Mange tror at noe som beveger seg, trenger en kraft for å holde farten. En
+      kraft trengs bare for å endre farten eller retningen.
+
+  - id: vannets-kretslop
+    type: omgrep
+    nivaa: 2
+    namn: "Vannets kretsløp"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "grunnskolen"
+    tekst_laerar: >-
+      Sjekk at elevene kan beskrive kretsløpet med fordampning, kondensasjon,
+      nedbør og avrenning, og at solen driver det. Geofag 2 legger vekt på havet,
+      atmosfæren og isen, på lagrene og oppholdstidene og på at vanndampen bærer
+      latent varme. Elever med Geofag 1 kjenner det hydrologiske kretsløpet med
+      vekt på ferskvann.
+    tekst_elev: >-
+      Vann fordamper, mest fra havet, kondenserer til skyer og faller som nedbør.
+      Det kan bli liggende som snø og is før det renner tilbake til havet.
+    doeme: >-
+      Havet rommer omtrent 96,5 % av alt vannet på jorden, mens atmosfæren bare
+      har rundt 0,001 %. Over to tredjedeler av ferskvannet er bundet som is og
+      snø.
+    misoppfatning: >-
+      Mange tror at vannet går i én enkel sirkel. Det finnes mange veier, og noen
+      tar timer, mens andre tar tusenvis av år.
+
+  - id: klima-natur-samfunn
+    type: omgrep
+    nivaa: 2
+    namn: "Klimaendringer i natur og samfunn"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "geografi"
+    tekst_laerar: >-
+      I geografi har elevene utforsket hva klimaendringer betyr for natur og
+      samfunn lokalt, regionalt eller globalt, og i naturfag vg1 hvordan de
+      påvirker utbredelsen av arter og biologisk mangfold. Sjekk at elevene kan
+      gi eksempler på konsekvenser i Norge, og skiller vær fra klima. Geofag 2
+      går videre med årsakene, med usikkerhet og med tilpasning og utslippskutt.
+    tekst_elev: >-
+      Fra geografi og naturfag vet du at klimaendringer påvirker natur, arter og
+      samfunn. I Geofag 2 lærer du mer om hvorfor klimaet endrer seg, og hvordan
+      samfunnet kan tilpasse seg.
+    doeme: >-
+      Snøen i Norge har i gjennomsnitt smeltet én til to uker tidligere om våren
+      enn før.
+    misoppfatning: >-
+      Mange tror at tilpasning betyr at vi har gitt opp å kutte utslippene.
+      Tilpasning trengs fordi klimaet allerede har endret seg, og jo mer
+      utslippene kuttes, desto færre steder møter tilpasningen grensene sine.
+
+  - id: karbon-i-naturen
+    type: omgrep
+    nivaa: 2
+    namn: "Karbon, fotosyntese og forbrenning"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "naturfag 10. trinn og vg1"
+    tekst_laerar: >-
+      Naturfag 10. trinn har fotosyntese, celleånding og karbonkretsløpet og
+      forbrenningsreaksjoner, og naturfag vg1 har karbonforbindelser og karbonets betydning for
+      livet. Sjekk at elevene ser fotosyntese og celleånding som motsatte prosesser for CO₂, og at
+      forbrenning av kull, olje og gass gir CO₂. Geofag 2 bygger videre med lagre og strømmer,
+      uten reaksjonslikninger.
+    tekst_elev: >-
+      Planter tar opp CO₂ gjennom fotosyntese. Dyr, planter og bakterier gir CO₂
+      tilbake gjennom celleånding og nedbrytning, og forbrenning av kull, olje og
+      gass gir også CO₂.
+    doeme: >-
+      Et tre bygger opp stammen med karbon fra CO₂ i luften. Når treet råtner
+      eller brennes, går karbonet tilbake til luften som CO₂.
+    misoppfatning: >-
+      Mange tror at de naturlige strømmene av CO₂ er små sammenlignet med
+      utslippene våre. De naturlige strømmene er mye større, men nesten i balanse,
+      mens utslippene kommer i tillegg hvert eneste år.
+
+  - id: platetektonikk-vulkanisme
+    type: omgrep
+    nivaa: 2
+    namn: "Platetektonikk og vulkanisme"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "naturfag 10. trinn, geografi"
+    tekst_laerar: >-
+      Naturfag 10. trinn bruker platetektonikkteorien til å forklare jordens utvikling over tid,
+      og i geografi har elevene lært hvordan indre krefter danner landskap. Sjekk at de vet at
+      platene flytter seg noen centimeter i året, og at vulkaner slipper ut gass og partikler.
+      Geofag 2 bruker dette som klimapådriv. Elever med Geofag 1 har lært mer om platetektonikk
+      fra før.
+    tekst_elev: >-
+      Jordskorpen består av plater som flytter seg noen centimeter i året. Over
+      millioner av år kan det åpne seg hele havbassenger, og et stort
+      vulkanutbrudd kan påvirke klimaet i noen år.
+    doeme: >-
+      Himalaya oppstod ved at den indiske og den eurasiske kontinentplaten kolliderte.
+      Kontinentalskorpen er lett og kan ikke lett synke ned i mantelen, så den blir foldet,
+      forkastet og fortykket, og fjellkjeden og Tibetplatået hever seg. Island ligger der den
+      nordamerikanske og den eurasiske platen beveger seg fra hverandre langs den midtatlantiske
+      ryggen. Magma stiger opp og danner ny skorpe. De mange vulkanene på Island skyldes både
+      spredningen og en manteldiapir (en «hotspot») under Island.
+    misoppfatning: >-
+      Mange tror at kontinentene og havene alltid har ligget der de ligger nå.
+      Platene flytter seg noen centimeter i året, og over millioner av år kan
+      hele havbassenger åpne seg mellom kontinentene.
+
+  - id: naturkatastrofer
+    type: omgrep
+    nivaa: 2
+    namn: "Natur- og miljøkatastrofer"
+    forkunnskap: {VG1: delvis, VG1-GFG1: ja, VG1-FYS1: delvis}
+    sist_sett: "geografi"
+    tekst_laerar: >-
+      I geografi har elevene utforsket årsakene til og konsekvensene av en
+      aktuell natur- eller miljøkatastrofe. Sjekk at de skiller en naturfare fra
+      risiko, og at risiko er sannsynlighet sammen med konsekvens. Begrepene er
+      ofte nye. Geofag 2 bruker dem om farer fra atmosfæren, havet og kryosfæren,
+      som storm, stormflo og snøskred. Elever med Geofag 1 har vurdert risiko ved
+      skred og flom.
+    tekst_elev: >-
+      En naturfare er et naturlig fenomen som kan gjøre skade. Risiko handler om
+      hvor sannsynlig det er at noe skjer, og hvor store konsekvensene blir.
+    doeme: >-
+      Et fjellskred som kan lage en flodbølge i en fjord, er lite sannsynlig i
+      ett bestemt år, men det kan ta mange liv.
+    misoppfatning: >-
+      Mange tror at en naturkatastrofe bare skyldes naturen. Hvor stor skaden
+      blir, avhenger også av hvor mange som bor der faren kan treffe, og hvor godt
+      samfunnet klarer å takle hendelsen.
+
+  - id: grafer-og-statistikk
+    type: prosedyre
+    nivaa: 1
+    namn: "Grafer, gjennomsnitt og trend"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "1P eller 1T, 9. og 10. trinn"
+    tekst_laerar: >-
+      Matematikk 9. trinn har sentralmål og spredningsmål i reelle datasett, og 10. trinn har
+      stigningstall som endring per enhet. Sjekk at elevene kan lese grafer med riktige akser og
+      enheter, regne gjennomsnitt og legge en trendlinje i et regneark. Geofag 2 bruker dette til
+      normaler, avvik og trender, for eksempel grader per tiår. Mange blander en kortvarig
+      svingning med en trend.
+    tekst_elev: >-
+      En graf viser hvordan noe endrer seg. Gjennomsnittet jevner ut tilfeldige
+      svingninger, og en trend er den langsiktige retningen, altså om verdiene
+      stiger eller synker over mange år.
+    doeme: >-
+      Normalen for sjøtemperaturen i september ved en målestasjon er
+      gjennomsnittet for september i alle årene fra 1991 til 2020.
+    misoppfatning: >-
+      Mange tror at en trendlinje viser hvorfor verdiene endrer seg. Trenden
+      sier bare at noe endrer seg, og hvor raskt, ikke hva som er årsaken.
+
+  - id: programmering
+    type: prosedyre
+    nivaa: 2
+    namn: "Programmering og enkle modeller"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "naturfag vg1, 1T, 10. trinn"
+    tekst_laerar: >-
+      Naturfag og matematikk på 10. trinn bruker programmering til å utforske, 1T har
+      programmering i problemløsing, og naturfag vg1 har programmer som modellerer naturfaglige
+      fenomener. Sjekk at elevene kan kjøre og endre et kort Python-program eller et regneark med
+      variabler, løkker og tidssteg. Geofag 2 bruker dette i enkle klimamodeller. Elever med
+      Fysikk 1 har brukt numeriske metoder.
+    tekst_elev: >-
+      Et program eller et regneark kan gjøre den samme utregningen mange ganger,
+      for eksempel ett tidssteg om gangen. Endrer du ett tall i en modell, ser
+      du raskt hva som skjer.
+    doeme: >-
+      Et Python-program på noen få linjer kan regne ut temperaturen jorden ville
+      hatt uten drivhuseffekt, ut fra solarkonstanten og albedoen.
+    misoppfatning: >-
+      Mange tror at en modell som er laget på datamaskin, gir det riktige svaret.
+      Svaret er aldri bedre enn forenklingene og tallene modellen bygger på.
+
+  - id: feltarbeid-geografi
+    type: prosedyre
+    nivaa: 2
+    namn: "Feltarbeid i geografi og utforsking i naturfag"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "geografi, naturfag 10. trinn og vg1"
+    tekst_laerar: >-
+      I geografi har elevene gjennomført et feltarbeid. Naturfag 10. trinn har hypoteser,
+      avhengige og uavhengige variabler og risikovurdering av forsøk, og naturfag vg1 har en
+      selvvalgt problemstilling. Sjekk at de kan formulere en problemstilling, planlegge målinger
+      og presentere funn. Måleusikkerhet og metadata er ofte nytt. Elever med Geofag 1 har gjort
+      geofaglig feltarbeid.
+    tekst_elev: >-
+      Du har gjort feltarbeid i geografi og utforsket en problemstilling i
+      naturfag. I Geofag 2 planlegger du målinger i havet, atmosfæren eller
+      kryosfæren selv.
+    doeme: >-
+      En gruppe måler sjøtemperaturen ved en brygge hver ettermiddag i to uker,
+      med samme termometer, og sammenligner med normalen for september.
+    misoppfatning: >-
+      Mange tror at problemstillingen kan lages etter at dataene er samlet inn.
+      Et godt feltarbeid er planlagt, og problemstillingen bestemmer hva og
+      hvordan du måler.
+
+  - id: prosent-standardform-enheter
+    type: prosedyre
+    nivaa: 2
+    namn: "Prosent, standardform og enheter"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "1P, 8.–10. trinn"
+    tekst_laerar: >-
+      1P har prosent, prosentpoeng, promille og vekstfaktor, tall på standardform og sammensatte
+      måleenheter, og ungdomsskolen har potenser. 1T har ikke disse målene, men elevene kjenner
+      dem fra ungdomsskolen. Sjekk at elevene kan regne med tierpotenser og enheter som W/m², ppm
+      og mm per år. Geofag 2 bruker dette i strålingsbalansen, karbonkretsløpet og havnivået.
+    tekst_elev: >-
+      Store og små tall skrives på standardform, for eksempel $1{,}5 \cdot 10^{11}$ m. Sammensatte
+      enheter som W/m² og mm per år sier hvor mye det er per flate eller per tid.
+    doeme: >-
+      Solarkonstanten er 1361 W/m², altså energien per sekund som treffer en kvadratmeter vendt
+      mot solen. CO₂ utgjør 0,04 % av tørr luft, som er 400 ppm.
+    misoppfatning: >-
+      Mange blander prosent og prosentpoeng. Går en andel fra 2 % til 3 %, har den økt med ett
+      prosentpoeng, men med 50 %.
+
+  - id: proporsjonalitet-funksjoner
+    type: omgrep
+    nivaa: 2
+    namn: "Proporsjonalitet og funksjoner"
+    forkunnskap: {VG1: ja, VG1-GFG1: ja, VG1-FYS1: ja}
+    sist_sett: "1P eller 1T, 10. trinn"
+    tekst_laerar: >-
+      1P har proporsjonalitet og omvendt proporsjonalitet, 1T har potensfunksjoner og
+      eksponentialfunksjoner, og 10. trinn har eksponentialfunksjoner og vekstfaktor. Sjekk at
+      elevene kan lese en sammenheng som «dobbelt så høy gir fire ganger så mye». Geofag 2 bruker
+      dette om tettheten til luft, bølgeenergien og halveringstiden for karbon-14.
+    tekst_elev: >-
+      To størrelser er proporsjonale når den ene dobles hvis den andre dobles. Er de omvendt
+      proporsjonale, halveres den ene når den andre dobles.
+    doeme: >-
+      Ved samme trykk er tettheten til luften omvendt proporsjonal med temperaturen i kelvin. En
+      bølge som er dobbelt så høy, har fire ganger så mye energi.
+    misoppfatning: >-
+      Mange tror at alt som øker sammen, er proporsjonalt. Bølgeenergien øker med bølgehøyden, men
+      en dobbelt så høy bølge har fire ganger så mye energi, ikke dobbelt så mye.

@@ -1,0 +1,672 @@
+# Del III
+klynge: atmosfaeren-og-vaeret
+namn: Atmosfæren og været
+farge: "#17566D"   # havblå, fargen til delen i Jordens puls
+nodar:
+
+  # ---- Atmosfærens oppbygning og vann i luften ----
+
+  - id: atmosfaerens-lag
+    type: omgrep
+    nivaa: 2
+    namn: "Atmosfærens sammensetning og lagdeling"
+    km: [km02, km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Tørr luft er nesten bare nitrogen og oksygen, som ikke er drivhusgasser. Vanndamp, CO₂,
+      metan, lystgass og ozon er drivhusgasser, og aerosoler er partikler som svever. Lagene er
+      delt etter temperaturen. Troposfæren varmes nedenfra og har været, og i stratosfæren stiger
+      temperaturen fordi ozonlaget absorberer UV-stråling. Tropopausen ligger i 8 til 10 km høyde
+      ved polene og rundt 17 km i tropene.
+    tekst_elev: >-
+      Atmosfæren er delt i lag etter hvordan temperaturen endrer seg med høyden. Nederst er troposfæren,
+      der været er og det blir kaldere oppover. Over den ligger stratosfæren, som er som et lokk over
+      været.
+    doeme: >-
+      CO₂ utgjør bare 0,04 % av tørr luft, men gir det største menneskeskapte strålingspådrivet.
+      Rutefly flyr ofte i 10 til 12 km høyde, rundt tropopausen på våre breddegrader, der det er lite skyer.
+    misoppfatning: >-
+      Mange tror at det burde være varmere høyt oppe, fordi du kommer nærmere solen, og fordi varm luft
+      stiger. Troposfæren varmes nedenfra, av bakken og havet, så det blir kaldere jo høyere du kommer.
+    byggjer_paa: [lufttrykk, kortbolget-langbolget]
+
+  - id: luftfuktighet
+    type: omgrep
+    nivaa: 2
+    namn: "Luftfuktighet, metning og duggpunkt"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Hvor mye vanndamp som skal til for å mette luften, avhenger nesten bare av temperaturen,
+      omtrent 7 % mer per grad. Relativ fuktighet er vanndampen i prosent av metningsmengden ved
+      samme temperatur, og duggpunktet er temperaturen luften må avkjøles til for å bli mettet.
+      Eleven skal lese av metningskurven og forklare hvorfor den relative fuktigheten stiger når
+      luften blir kaldere.
+    tekst_elev: >-
+      Varm luft kan inneholde mye mer vanndamp enn kald luft før den blir mettet. Relativ fuktighet
+      sier hvor nær luften er å bli mettet. Duggpunktet er temperaturen der luften blir mettet hvis du
+      kjøler den ned.
+    doeme: >-
+      En ettermiddag er luften 20 °C med 60 % relativ fuktighet. Mettet luft ved 20 °C har omtrent
+      17,2 g/m³ vanndamp, så luften har omtrent 10,3 g/m³. Når temperaturen har falt til omtrent 11,5
+      °C, er luften mettet, og det kan dannes dugg.
+    misoppfatning: >-
+      Mange tror at relativ fuktighet sier hvor mye vanndamp det er i luften. Går den fra 50 % om
+      ettermiddagen til 100 % om natten, trenger det ikke ha kommet mer vanndamp. Luften har bare
+      blitt kaldere.
+    byggjer_paa: [vannets-kretslop, temperatur-og-varme]
+
+  - id: latent-varme
+    type: omgrep
+    nivaa: 1
+    namn: "Latent varme"
+    km: [km04, km02]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Latent varme er energien vann tar opp når det fordamper eller smelter, uten at temperaturen
+      endrer seg, og som frigjøres når vanndampen kondenserer eller vannet fryser. Eleven skal
+      forklare at fordampning flytter energi fra havet til atmosfæren, og at kondensasjonen gjør
+      luften i en sky varmere enn den ellers ville vært. Begrepet forklarer fuktigadiabaten,
+      bygeskyer og mye av varmetransporten mot polene.
+    tekst_elev: >-
+      Når vann fordamper, tar vanndampen med seg energi. Energien frigjøres igjen når vanndampen
+      kondenserer i en sky. Slik flytter vanndampen varme fra havet og opp i atmosfæren, ofte
+      tusenvis av kilometer.
+    doeme: >-
+      Vann som fordamper fra havet ved 25° N, kan kondensere i et lavtrykk ved 55° N. På midlere
+      breddegrader står vanndampen for omtrent halvparten av energien atmosfæren frakter mot polene.
+    misoppfatning: >-
+      Mange tror at det er skydråpene som blir varmere når latent varme frigjøres. Energien går til
+      luften i luftpakken, som blir varmere og lettere enn den ellers ville vært. Det kan gi sterkere
+      oppvind.
+    byggjer_paa: [temperatur-og-varme, vannets-kretslop]
+
+  - id: adiabatisk-avkjoling
+    type: forklaring
+    nivaa: 1
+    namn: "Luft som stiger, blir kaldere (tørradiabaten og fuktigadiabaten)"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: bruke
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      En luftpakke som stiger, kommer til lavere trykk, utvider seg og blir kaldere uten å
+      utveksle varme med omgivelsene. Umettet luft følger tørradiabaten, 1 °C per 100 m, og mettet
+      luft fuktigadiabaten, her 0,6 °C per 100 m, fordi kondensasjonen frigjør latent varme.
+      Eleven skal bruke adiabatene og skybaseformelen $h = (T - T_d) \cdot 125$ m/°C.
+      Eksamensoppgaver med 0,5 °C per 100 m beholder den verdien.
+    tekst_elev: >-
+      Luft som stiger, utvider seg og blir kaldere. Umettet luft blir 1 °C kaldere per 100 m. Når
+      luften er mettet og det dannes en sky, blir den bare 0,6 °C kaldere per 100 m, fordi
+      kondensasjonen frigjør latent varme.
+    doeme: >-
+      Ved bakken er luften 20 °C og duggpunktet 12 °C. Skybasen ligger da i $(20 - 12) \cdot 125 =
+      1000$ m, der luftpakken er 10 °C. I 2000 m har den blitt 4 °C. Uten kondensasjonen ville den
+      vært 0 °C.
+    misoppfatning: >-
+      Mange tror at luft som stiger, blir kald fordi den gir fra seg varme til luften rundt.
+      Avkjølingen kommer av at luften utvider seg når trykket blir lavere. En sykkelpumpe som blir
+      varm når luften presses sammen, viser det motsatte.
+    byggjer_paa: [lufttrykk, luftfuktighet, latent-varme]
+
+  - id: skyer-nedbor
+    type: forklaring
+    nivaa: 2
+    namn: "Skyer og nedbør"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      En sky dannes når fuktig luft avkjøles til duggpunktet og vanndampen kondenserer på
+      kondensasjonskjerner, oftest fordi luften løftes ved konveksjon, orografisk løft, frontløft
+      eller konvergens. Skyene får navn etter høyde og form. På våre breddegrader starter det
+      meste av nedbøren som iskrystaller i Bergeron-prosessen, og temperaturen under skyen avgjør
+      om den når bakken som snø, sludd, regn eller underkjølt regn.
+    tekst_elev: >-
+      En sky er bittesmå vanndråper eller iskrystaller. Den dannes når luften avkjøles til
+      duggpunktet, oftest fordi den stiger. Når det regner en sommerdag i Norge, har regndråpene ofte
+      vært snø høyere oppe.
+    doeme: >-
+      En skydråpe er omtrent 0,01 mm i diameter og faller omtrent 1 cm per sekund, så den minste
+      oppvind holder den svevende. En regndråpe er 1 til 5 mm, så det trengs rundt en million
+      skydråper til én regndråpe.
+    misoppfatning: >-
+      Mange tror at skyer og «dampen» fra en kjele er vanndamp. Vanndamp er en usynlig gass. Det du
+      ser, er små dråper eller iskrystaller der vanndampen har kondensert.
+    byggjer_paa: [luftfuktighet, adiabatisk-avkjoling]
+
+  - id: stabilitet
+    type: omgrep
+    nivaa: 1
+    namn: "Stabilitet og inversjon"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Stabiliteten finnes ved å sammenligne miljøgradienten, hvor raskt temperaturen i luften
+      rundt synker med høyden (i snitt 0,65 °C per 100 m), med adiabatene. Luften er absolutt
+      stabil når miljøgradienten er mindre enn 0,6 °C per 100 m, absolutt ustabil når den er
+      større enn 1 °C per 100 m, og betinget ustabil mellom. Stabiliteten avgjør om det blir flate
+      lagskyer eller bygeskyer. En inversjon, der temperaturen stiger med høyden, er svært stabil
+      og holder forurensning nær bakken.
+    tekst_elev: >-
+      Luften er stabil når en luftpakke som løftes, blir kaldere enn luften rundt og synker tilbake.
+      Blir den varmere, stiger den videre, og det kan bli bygeskyer. I en inversjon blir det varmere
+      oppover, og luften ligger som et lokk.
+    doeme: >-
+      En klar og vindstille vinternatt renner kald luft ned dalsidene og samler seg i dalbunnen. I en
+      fjelldal i desember kan det være minus 12 °C i dalbunnen og pluss 3 °C 200 m høyere opp, og
+      vedrøyk og eksos samles under inversjonen.
+    misoppfatning: >-
+      Mange blander miljøgradienten og adiabatene. Miljøgradienten er hvor raskt luften rundt blir
+      kaldere med høyden, mens adiabatene sier hvor raskt en luftpakke som løftes, blir kaldere.
+      Snittet 0,65 °C per 100 m er ikke fuktigadiabaten.
+    byggjer_paa: [adiabatisk-avkjoling, atmosfaerens-lag]
+
+  # ---- Den globale sirkulasjonen i atmosfæren ----
+
+  - id: energioverskudd-tropene
+    type: forklaring
+    nivaa: 2
+    namn: "Energioverskudd i tropene og underskudd ved polene"
+    km: [km02]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Tropene har strålingsoverskudd og polområdene strålingsunderskudd, og atmosfæren og havet
+      frakter til sammen litt over 5 PW mot hver pol. Transporten er størst rundt 36° N og S, ved
+      grensen mellom overskudd og underskudd. Utenfor tropene gjør atmosfæren det meste, med varm
+      luft og vanndamp som bærer latent varme. Eleven skal bruke strålingsfordelingen til å
+      forklare at forskjellen i oppvarming driver den globale sirkulasjonen.
+    tekst_elev: >-
+      Tropene absorberer mer stråling fra solen enn de emitterer, og polområdene mindre. Atmosfæren og
+      havet frakter hele tiden varme mot polene. Forskjellen i oppvarming driver vindene på jorden.
+    doeme: >-
+      Ved 35° N står atmosfæren for rundt 80 % av varmetransporten mot polen, og havet for resten.
+      Havet frakter mer varme enn atmosfæren bare i tropene, like nord for ekvator.
+    misoppfatning: >-
+      Mange tror at havet, med Golfstrømsystemet, frakter mest varme mot nord. På midlere
+      breddegrader er det atmosfæren som gjør det meste. Mange tror også at transporten er størst ved
+      ekvator, men den er størst der overskuddet går over i underskudd.
+    byggjer_paa: [innstraling-breddegrad, stralingsbalanse, latent-varme]
+
+  - id: trecellemodellen
+    type: representasjon
+    nivaa: 1
+    namn: "Trecellemodellen"
+    km: [km02, km03]
+    kjerneelement: [jordsystemer, modellering]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Trecellemodellen er et gjennomsnittsbilde med Hadley-cellen, Ferrel-cellen og polarcellen på
+      hver halvkule. Hadley-cellen og polarcellen er termisk direkte, og Hadley-cellen slutter
+      rundt 30° N og S fordi corioliseffekten bøyer luften i høyden mot øst. Ferrel-cellen er
+      termisk indirekte og bare gjennomsnittet av lavtrykk og høytrykk på midlere breddegrader.
+      Eleven skal forklare cellene og trykkbeltene og si hva modellen forenkler.
+    tekst_elev: >-
+      Trecellemodellen deler hver halvkule i tre sirkulasjonsceller. Luften stiger ved ekvator og
+      rundt 60° N og S og synker rundt 30° N og S og ved polene. Modellen viser et gjennomsnitt
+      over mange år, ikke hvordan luften går en bestemt dag.
+    doeme: >-
+      I Hadley-cellen stiger luften i bygeskyer ved ekvator opp mot tropopausen, rundt 17 km over
+      bakken. Rundt 30° N og S synker den, varmes adiabatisk og gir et tørt høytrykksbelte med
+      ørkener som Sahara.
+    misoppfatning: >-
+      Mange tror at luften synker ved 30° N og S fordi den har blitt kald. Den mister varme hele
+      veien fra ekvator. Hovedgrunnen er at corioliseffekten bøyer luften i høyden mot øst, så den
+      kommer knapt lenger mot polen og hoper seg opp.
+    byggjer_paa: [energioverskudd-tropene, lufttrykk, corioliseffekten, atmosfaerens-lag]
+
+  - id: vindbeltene
+    type: omgrep
+    nivaa: 2
+    namn: "Passatvindene, den intertropiske konvergenssonen og vestavindsbeltet"
+    km: [km02, km03, km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Trykkbeltene i trecellemodellen gir vindbeltene ved bakken. Passatvindene blåser fra de
+      subtropiske høytrykkene mot den intertropiske konvergenssonen (ITCZ) og bøyes av til
+      nordøstpassat og sørøstpassat. ITCZ er den stigende delen av Hadley-cellen, ligger i snitt
+      rundt 6° N og følger solen. I vestavindsbeltet, mellom omtrent 35° og 65° på begge
+      halvkuler, skifter vinden mye fordi lavtrykk og høytrykk passerer. Eleven skal forklare
+      vindretningene med corioliseffekten.
+    tekst_elev: >-
+      Passatvindene blåser fra nordøst og sørøst inn mot ekvator. Der møtes de i den intertropiske
+      konvergenssonen, med bygeskyer og mye regn. Norge ligger i vestavindsbeltet, så de fleste
+      lavtrykkene våre kommer fra vest.
+    doeme: >-
+      Passatvindene blåser fra samme retning det meste av året, med en middelstyrke på 5 til 7 m/s. I
+      ITCZ kan bygeskyene nå 12 til 15 km opp, og det kan komme 200 til 600 mm nedbør i måneden.
+    misoppfatning: >-
+      Mange tror at vinden har navn etter hvor den blåser mot. Nordøstpassaten blåser fra nordøst mot
+      ekvator, slik vindretningene i værvarselet også sier hvor vinden kommer fra.
+    byggjer_paa: [trecellemodellen]
+
+  - id: jetstrommer
+    type: omgrep
+    nivaa: 1
+    namn: "Jetstrømmer"
+    km: [km03, km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Jetstrømmene er smale bånd med sterk vestavind 8 til 12 km over bakken, nær tropopausen.
+      Temperaturforskjellen mellom nord og sør gir en trykkforskjell som vokser med høyden, og
+      vinden i høyden blir geostrofisk. Den subtropiske jetstrømmen ligger rundt 20° til 30° N og
+      S, og polarfront-jetstrømmen over polarfronten. Eleven skal forklare hvorfor jetstrømmene
+      blåser fra vest og er sterkest om vinteren, og hvordan de styrer lavtrykkene.
+    tekst_elev: >-
+      Høyt oppe, 8 til 12 km over bakken, blåser jetstrømmene som smale elver av sterk vind fra vest. Jo
+      større temperaturforskjellen er mellom nord og sør, desto sterkere blir de. Polarfront-jetstrømmen
+      styrer hvor lavtrykkene går.
+    doeme: >-
+      Vinden i jetstrømmen er vanligvis 25 til 50 m/s og av og til over 100 m/s. Ligger
+      polarfront-jetstrømmen langt nord, går lavtrykkene mot Norskehavet og kysten av Norge, og
+      Vestlandet får mildt, vått og skiftende vær.
+    misoppfatning: >-
+      Mange hopper over trykket og tror at temperaturforskjellen gir jetstrømmen direkte.
+      Temperaturforskjellen gir en trykkforskjell i høyden, og den gir geostrofisk vind fra vest.
+    byggjer_paa: [trecellemodellen, geostrofisk-balanse, atmosfaerens-lag]
+
+  - id: rossbybolger
+    type: forklaring
+    nivaa: 2
+    namn: "Rossbybølger, tråg og rygger"
+    km: [km03, km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Polarfront-jetstrømmen bukter seg i rossbybølger fordi corioliseffekten blir sterkere mot
+      polene. Der bølgen bøyer mot ekvator, er det et tråg med kald luft, og der den bøyer mot
+      polen, en rygg med varm luft. Øst for et tråg er det divergens i høyden og ofte lavtrykk ved
+      bakken, og øst for en rygg konvergens og høytrykk. Bølgene flytter varme mot polen og kan gi
+      blokkering når de står stille.
+    tekst_elev: >-
+      Jetstrømmen bukter seg i store bølger rundt jorden. I et tråg kommer kald luft langt sørover,
+      og i en rygg kommer varm luft langt nordover. Står bølgene stille, kan været henge seg opp med
+      lange kuldeperioder eller hetebølger.
+    doeme: >-
+      Det er vanlig med to til seks rossbybølger rundt jorden, og hver er flere tusen kilometer lang.
+      Når vinden i høyden er svak, kan bølgene bli liggende i ro, og et høytrykk kan blokkere for
+      lavtrykkene som ellers kommer inn mot Norge.
+    misoppfatning: >-
+      Mange tror at bølgene ikke kan flytte varme, fordi det går like mye luft mot nord som mot sør.
+      Luften som går mot nord, er varm, og luften som går mot sør, er kald, så det blir netto
+      varmetransport mot polen.
+    byggjer_paa: [jetstrommer]
+
+  - id: monsun
+    type: forklaring
+    nivaa: 2
+    namn: "Monsun"
+    km: [km02, km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Monsun er et vindsystem der den rådende vinden snur med årstidene. Om sommeren blir land
+      varmere enn havet, det dannes et termisk lavtrykk, og den intertropiske konvergenssonen
+      (ITCZ) flytter seg langt nord over Sør-Asia. Sørøstpassaten krysser ekvator, bøyes mot høyre
+      og blir sørvestmonsunen, som gir regntid. Om vinteren blåser tørr nordøstmonsun ut fra et
+      kaldt høytrykk over land.
+    tekst_elev: >-
+      Monsun er vind som snur med årstidene. Om sommeren blir land varmere enn havet, og fuktig luft
+      fra havet strømmer inn og gir regntid. Om vinteren blåser tørr luft ut fra land.
+    doeme: >-
+      Sommermonsunen når sørspissen av India rundt 1. juni og dekker hele landet rundt 8. juli. I
+      store deler av Sør-Asia kommer over 75 % av årsnedbøren i regntiden fra juni til september.
+    misoppfatning: >-
+      Mange tror at monsun betyr regn. Monsun er et vindsystem, og regntiden kommer med
+      sommermonsunen. Den blåser fra sørvest, ikke rett fra sør, fordi vinden bøyes mot høyre etter
+      at den har krysset ekvator.
+    byggjer_paa: [vindbeltene]
+
+  # ---- Værsystemer på global, regional og lokal skala ----
+
+  - id: luftmasser-fronter
+    type: omgrep
+    nivaa: 1
+    namn: "Luftmasser og fronter"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      En luftmasse får temperatur og fuktighet fra kildeområdet (arktisk, polar, tropisk; maritim,
+      kontinental). En front er en skrå flate der kald, tettere luft ligger som en kile under varm
+      luft. Varmfronten heller omtrent 1:200 og gir skyopptrekk og jevn nedbør, kaldfronten
+      omtrent 1:100 og gir byger. Eleven skal forklare været når varmfront, varmsektor og
+      kaldfront passerer, og hva en okklusjon er.
+    tekst_elev: >-
+      En luftmasse er mye luft med omtrent lik temperatur og fuktighet. Der to
+      luftmasser møtes, ligger en front. Når fronten passerer, skifter skyer, nedbør,
+      vind og temperatur i en fast rekkefølge.
+    doeme: >-
+      Varmfronten heller omtrent 1:200, så frontflaten ligger 5 km over bakken 1000 km
+      foran fronten. Du ser fjærskyene lenge før regnet kommer, og så blir skyene
+      lavere og tykkere, fra cirrus til nimbostratus.
+    misoppfatning: >-
+      Mange tror at en front er en loddrett vegg eller en linje, slik streken på
+      værkartet ser ut. Streken er bare der frontflaten treffer bakken. Flaten heller
+      svært lite og ligger alt over hodet ditt lenge før fronten kommer.
+    byggjer_paa: [tetthet-luft-sjovann, skyer-nedbor]
+
+  - id: ekstratropisk-lavtrykk
+    type: forklaring
+    nivaa: 1
+    namn: "Ekstratropiske lavtrykk og polarfrontteorien"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Polarfrontteorien (Bergensskolen) beskriver lavtrykket som en bølge på polarfronten som får
+      varmsektor, okkluderer og fylles. Energien kommer fra temperaturforskjellen mellom
+      luftmassene. Lavtrykket blir dypere når det ligger øst for et tråg, der divergens i høyden
+      fjerner mer luft enn det som strømmer inn ved bakken. Eleven skal kunne livsløpet, fagordene
+      dypere og fylles, og at modellen er en forenkling.
+    tekst_elev: >-
+      Lavtrykkene som gir det meste av været i Norge, dannes som bølger på
+      polarfronten. De blir dypere, og når kaldfronten tar igjen
+      varmfronten, svekkes de, og trykket i sentrum stiger igjen. De får
+      energi fra temperaturforskjellen mellom kald og varm luft.
+    doeme: >-
+      Trykket i sentrum av ekstremværet Amy falt fra 984 til 939 hPa på 24 timer i
+      oktober 2025. Det er nesten dobbelt så mye som grensen for en bombesyklon, 24 hPa
+      på 24 timer ved 60° N.
+    misoppfatning: >-
+      Mange tror at lavtrykket blir dypere fordi det suger inn luft ved bakken. Luften
+      som strømmer inn, fyller lavtrykket. Det blir dypere bare når enda mer luft
+      strømmer ut i høyden, øst for et tråg i jetstrømmen.
+    byggjer_paa: [luftmasser-fronter, rossbybolger, geostrofisk-balanse]
+
+  - id: hoytrykk-blokkering
+    type: forklaring
+    nivaa: 2
+    namn: "Høytrykk og blokkering"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      I et høytrykk synker luften, blir varmere adiabatisk og får lavere relativ fuktighet, så
+      skyene løses opp. Om sommeren gir det sol og varme, om vinteren utstråling, inversjon og
+      kulde. En blokkering er et høytrykk som ligger i ro i en stor rygg i polarfront-jetstrømmen,
+      ofte som en omegablokkering, i gjennomsnitt 7 til 10 dager. Lavtrykkene går rundt. Eleven
+      skal forklare hvorfor det samme været kan vare lenge.
+    tekst_elev: >-
+      I et høytrykk synker luften og blir varmere, så skyene løses opp. Et høytrykk
+      som blir liggende i ro, kalles en blokkering. Da går lavtrykkene rundt det, og
+      det samme været kan vare i én til to uker.
+    doeme: >-
+      Mai til juli 2018 var den varmeste perioden som er målt i Norge, 3,1 °C over
+      normalen for 1961 til 1990. Et høytrykk over Skandinavia holdt lavtrykkene unna,
+      og perioden fikk bare 74 % av normal nedbør.
+    misoppfatning: >-
+      Mange tror at høytrykk betyr varmt vær. Om vinteren emitterer bakken mye
+      langbølget stråling når himmelen er klar, og høytrykk gir ofte de kaldeste
+      dagene, med inversjon og tåke i dalene.
+    byggjer_paa: [rossbybolger, adiabatisk-avkjoling]
+
+  - id: tropiske-sykloner
+    type: forklaring
+    nivaa: 2
+    namn: "Tropiske sykloner"
+    km: [km04, km11]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Tropiske sykloner dannes over hav som er minst 26 til 27 °C, med fuktig luft, lite vindskjær
+      og minst omtrent 5° fra ekvator, så corioliseffekten kan gi rotasjon. Latent varme driver en
+      selvforsterkende prosess. De har varm kjerne, øye og øyevegg og ingen fronter. Saffir-
+      Simpson-skalaen bygger bare på vinden, og stormflo og regnflom tar flest liv. Eleven skal
+      sammenligne med lavtrykkene på polarfronten.
+    tekst_elev: >-
+      En tropisk syklon er et lavtrykk som dannes over varmt hav i tropene. Den får
+      energi fra latent varme når vanndamp kondenserer, og den har et øye i midten og
+      ingen fronter.
+    doeme: >-
+      Orkanen Gabrielle var sterkest 23. september 2025 øst for Bermuda, med 62 m/s og
+      944 hPa, altså kategori 4. Over kaldere hav ble den svakere, og ved Asorene var
+      den blitt et ekstratropisk lavtrykk.
+    misoppfatning: >-
+      Mange tror at kategorien sier hvor farlig en tropisk syklon er. Skalaen bygger
+      bare på vinden, mens det er stormflo og regnflom som tar flest liv. En langsom
+      syklon i kategori 1 kan gi mer flom enn en rask i kategori 4.
+    byggjer_paa: [latent-varme, corioliseffekten]
+    forvekslast_med: [ekstratropisk-lavtrykk]
+
+  - id: polare-lavtrykk
+    type: forklaring
+    nivaa: 2
+    namn: "Polare lavtrykk"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Polare lavtrykk er små (150 til 400 km) og kraftige lavtrykk som dannes om vinteren når
+      svært kald luft strømmer ut over åpent og mye varmere hav. Luften blir ustabil, og latent
+      varme fra bygeskyene driver lavtrykket. De lever under ett døgn, gir storm og snøbyger og er
+      vanskelige å varsle. Eleven skal forklare dannelsen og sammenligne med tropiske sykloner.
+    tekst_elev: >-
+      Et polart lavtrykk er et lite, men kraftig lavtrykk som dannes om vinteren når
+      svært kald luft strømmer ut over varmere hav. Det kan gi storm og snøbyger på
+      kort tid.
+    doeme: >-
+      En tommelfingerregel er at havet må være minst 40 °C varmere enn luften 6 km
+      over havet, for eksempel 10 °C i havet og minus 30 °C i 6 km. Det er 10 til 15
+      polare lavtrykk i året, flest i januar, de fleste i Norskehavet og Barentshavet.
+    misoppfatning: >-
+      Mange tror at polare lavtrykk dannes over isen. De dannes over åpent hav, ofte
+      like utenfor iskanten, fordi det er det varme havet som gir dem energi.
+    byggjer_paa: [stabilitet, latent-varme]
+
+  - id: lokalvaer
+    type: forklaring
+    nivaa: 1
+    namn: "Lokalvær og orografisk nedbør"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Lokalvær oppstår fordi land og hav eller fjell og daler varmes ulikt (sjøbris og landbris,
+      dalvind og fjellvind), fordi kald luft renner ned (fallvind), eller fordi fjell tvinger
+      luften opp (orografisk nedbør og regnskygge). Fønvind blir varm fordi luften avkjøles med
+      0,6 °C per 100 m i skyen og varmes med 1 °C per 100 m på vei ned. Eleven skal forklare og
+      regne ut fønvind og skille den fra fallvind.
+    tekst_elev: >-
+      Fjell, daler, land og hav gir vær som bare finnes der du bor. Sjøbris, fallvind,
+      orografisk nedbør og fønvind kommer av at luften varmes ulikt eller blir tvunget
+      opp og ned.
+    doeme: >-
+      Luft med 15 °C ved havet stiger over et fjell på 2000 m med skybase i 1000 m.
+      Den er 5 °C ved skybasen, $-1$ °C på toppen og 19 °C ved havet på lesiden.
+      Norgesrekorden for januar, 19,0 °C på Sunndalsøra 2. januar 2020, kom med fønvind.
+    misoppfatning: >-
+      Mange tror at fønvinden er varm fordi den kommer fra et varmere sted i sør.
+      Varmen kommer av at luften avkjøles langsommere i skyen på vei opp enn den
+      varmes på vei ned, fordi kondensasjonen frigjør latent varme.
+    byggjer_paa: [trykkgradientkraft, adiabatisk-avkjoling]
+
+  - id: bygeskyer-torden
+    type: forklaring
+    nivaa: 2
+    namn: "Bygeskyer og tordenvær"
+    km: [km04, km11]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      En cumulonimbus trenger fuktig, ustabil luft og et løft, og latent varme lar den vokse til
+      tropopausen. En bygecelle går gjennom vekstfase, moden fase og oppløsningsfase og lever en
+      halv til én time. Torden er trykkbølgen fra luft som varmes eksplosivt langs lynkanalen.
+      Eleven skal forklare livsløpet til en bygecelle og hvorfor Norge har sommertorden i
+      innlandet og vintertorden langs kysten.
+    tekst_elev: >-
+      En bygesky vokser når fuktig, ustabil luft blir løftet. Den kan gi kraftige
+      byger, hagl, vindkast, lyn og torden, men en enkelt bygecelle lever bare en
+      halv til én time.
+    doeme: >-
+      Lyden fra lynet går med omtrent 340 m/s og bruker omtrent 3 sekunder på én
+      kilometer. Teller du 9 sekunder fra lynet til tordenen, er lynet omtrent 3 km
+      unna. Den 24. juli 2025 ble det registrert over 35 000 lyn i Sør-Norge.
+    misoppfatning: >-
+      Mange tror at torden er lyden av skyer som kolliderer. Torden er trykkbølgen
+      fra luften langs lynkanalen, som varmes til omtrent 30 000 K og utvider seg
+      eksplosivt.
+    byggjer_paa: [stabilitet, latent-varme, atmosfaerens-lag]
+
+  # ---- Værkart og værutvikling ----
+
+  - id: bakkekart
+    type: representasjon
+    nivaa: 1
+    namn: "Bakkekart med isobarer, fronter og vindpiler"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: bruke
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Eleven skal lese analysekart og prognosekart. Isobarene (for hver 5. hPa) viser trykket
+      regnet om til havnivå. Av dem leser eleven trykksentre, vindstyrke (tette isobarer gir sterk
+      vind) og vindretning (mot klokken og litt innover rundt et lavtrykk). Eleven leser også
+      frontsymboler, trykkendring (F3, S4), vindpiler i knop og Beaufortskalaen, og går fra
+      analyse til et enkelt varsel.
+    tekst_elev: >-
+      På bakkekartet finner du lavtrykk, høytrykk og fronter. Der isobarene ligger
+      tett, blåser det mye. Vindpilen peker dit vinden kommer fra, og fjærene viser
+      hvor sterk den er.
+    doeme: >-
+      F3 på et analysekart fra Meteorologisk institutt betyr at trykket har falt
+      3 hPa de siste tre timene. En vindpil med to hele og én halv fjær er 25 knop,
+      omtrent 13 m/s, altså liten kuling.
+    misoppfatning: >-
+      Mange tror at det blåser mest der trykket er lavest. Vinden er sterkest der
+      isobarene ligger tettest, og det er aldri i selve sentrum av lavtrykket.
+    byggjer_paa: [lufttrykk, luftmasser-fronter, geostrofisk-balanse]
+
+  - id: hoydekart
+    type: representasjon
+    nivaa: 2
+    namn: "Høydekart og vertikalprofiler"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: bruke
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Et høydekart viser hvor høyt en trykkflate ligger, med høydekoter i dekameter. Flaten ligger
+      lavt over kald luft. Eleven skal finne tråg og rygger på 500 hPa-kartet, lese vindretningen
+      langs høydekotene, se at lavtrykket ved bakken ligger øst for tråget, og finne luftmasser og
+      fronter på 850 hPa-kart. I en vertikalprofil leser eleven skyer, inversjon og stabilitet av
+      temperaturen og duggpunktet.
+    tekst_elev: >-
+      Høydekartet viser hvor høyt over havet et bestemt trykk ligger. Der ser du
+      tråg, rygger og jetstrømmen som styrer lavtrykkene. En vertikalprofil viser
+      temperaturen og duggpunktet oppover i luften over ett sted.
+    doeme: >-
+      Tallet 552 på et 500 hPa-kart betyr at trykkflaten ligger 5520 m over havet.
+      Et tråg som nærmer seg fra vest, forteller at lavtrykket ved bakken kan bli
+      dypere og at været blir skiftende.
+    misoppfatning: >-
+      Mange tror at høydekartet viser trykket i en bestemt høyde. Trykket er det samme
+      over hele kartet, og det er høyden til trykkflaten som er lik langs en
+      høydekote.
+    byggjer_paa: [jetstrommer, rossbybolger, stabilitet]
+
+  - id: satellitt-radar
+    type: representasjon
+    nivaa: 2
+    namn: "Satellitt- og radarbilder"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: bruke
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eleven skal skille geostasjonære satellitter og polarbanesatellitter og lese tre kanaler.
+      Synlig lys viser reflektert sollys. Infrarødt viser temperaturen til det øverste satellitten
+      ser, så høye og kalde skytopper blir hvite. Vanndamp viser fuktig og tørr luft i høyden.
+      Radaren viser nedbøren, med svakheter langt unna og bak fjell. Radar og lyndata brukes til
+      nowcasting.
+    tekst_elev: >-
+      Satellittbilder viser skyene, og radarbilder viser nedbøren. I infrarødt er
+      høye, kalde skyer hvite. På et lavtrykk ser du ofte frontene som et skybånd
+      som bøyer seg inn mot sentrum.
+    doeme: >-
+      I det infrarøde bildet av ekstremværet Amy 3. oktober 2025 var skyene langs
+      frontene over Nordsjøen og kysten av Norge helt hvite, fordi toppene var høye og
+      kalde. Vest for lavtrykket var skyene grå, fordi de var lavere og varmere.
+    misoppfatning: >-
+      Mange tror at hvitt på et infrarødt bilde betyr tykke skyer og regn. Hvitt betyr
+      kalde, høye skytopper. En tynn fjærsky kan være hvit og et tykt, lavt skylag
+      grått. Nedbøren ser du på radaren.
+    byggjer_paa: [skyer-nedbor, kortbolget-langbolget]
+
+  - id: meteogram-prognosekart
+    type: representasjon
+    nivaa: 2
+    namn: "Meteogram og prognosekart"
+    km: [km04, km05]
+    kjerneelement: [jordsystemer, modellering]
+    verbnivaa: bruke
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Et prognosekart er lagt opp som et analysekart, men viser situasjonen fram i tid og bygger
+      på værmodeller og meteorologens vurdering. Et meteogram viser været på ett sted over tid, og
+      eleven skal lese frontpassasjer ut av trykk, nedbør, temperatur og vinddreiing. Eleven skal
+      også vite at varselet blir mer usikkert jo lenger fram det gjelder, og hva sannsynlighet for
+      nedbør betyr.
+    tekst_elev: >-
+      Et prognosekart viser hvordan værsituasjonen ventes å bli. Et meteogram viser
+      været på ett sted time for time, og der kan du se når frontene passerer.
+    doeme: >-
+      I meteogrammet for Bergen faller trykket i nesten to døgn og er lavest dag 2
+      klokken 18. Først kommer jevnt regn fra varmfronten, så kraftig regn fra
+      kaldfronten, og vinden dreier fra sørøst til vest og nordvest.
+    misoppfatning: >-
+      Mange tror at et varsel med 30 % sannsynlighet for regn var feil når det ikke
+      regnet. Et varsel med sannsynlighet kan bare vurderes over mange tilfeller.
+    byggjer_paa: [bakkekart]
+
+  - id: tolke-vaerutvikling
+    type: prosedyre
+    nivaa: 1
+    namn: "Følge og tolke værutviklingen over flere dager"
+    km: [km04]
+    kjerneelement: [jordsystemer]
+    verbnivaa: vurdere
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Eleven skal følge et værsystem på en serie med kart. Hvordan flytter trykksentre og fronter
+      seg, og hvor fort? Blir lavtrykket dypere eller fylles det, og hvor ligger tråget i høyden?
+      Eleven setter sammen bakkekart, høydekart, satellitt, radar og meteogram til et begrunnet
+      varsel og kontrollerer det mot været som kom. Eksemplene er mai 2024 og ekstremværet Amy.
+    tekst_elev: >-
+      Med en serie kart kan du se hvilken vei lavtrykkene går, og om de blir dypere
+      eller fylles. Setter du sammen kartene, kan du lage ditt eget værvarsel og
+      sjekke det mot været som kom.
+    doeme: >-
+      Den 7. mai 2024 lå et høytrykk over Skandinavia med tåke i Nordsjøen. Den
+      9. mai hadde et lavtrykk dannet seg vest for Møre, trykket falt 4 hPa på tre
+      timer, og varmfronten nærmet seg Vestlandet med skyopptrekk og regn.
+    misoppfatning: >-
+      Mange tror at å tolke et værkart er å beskrive det, for eksempel å liste opp
+      temperatur, vind og nedbør. Å tolke er å forklare været med kartene og si
+      hvordan det vil utvikle seg.
+    byggjer_paa: [bakkekart, ekstratropisk-lavtrykk, meteogram-prognosekart, hoydekart, satellitt-radar]

@@ -1,0 +1,368 @@
+# Del II
+klynge: energi-og-bevegelse
+namn: Energi og bevegelse
+farge: "#F3A348"   # rav, fargen til delen i Jordens puls
+nodar:
+
+  # ---- Stråling og energibalanse ----
+
+  - id: kortbolget-langbolget
+    type: omgrep
+    nivaa: 1
+    namn: "Kortbølget og langbølget stråling"
+    km: [km02]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: ja}
+    tekst_laerar: >-
+      Alt over 0 K emitterer elektromagnetisk stråling, og temperaturen bestemmer både
+      bølgelengden (Wiens forskyvningslov) og mengden (Stefan-Boltzmanns lov, $E = \sigma T^4$).
+      Solen, omtrent 6000 K, har topp ved omtrent 0,5 mikrometer, og jordoverflaten, 288 K, ved
+      omtrent 10 mikrometer. Grensen ved 4 mikrometer skiller kortbølget fra langbølget. Eleven
+      skal bruke de fem strålingsprosessene presist, ikke utlede likningene.
+    tekst_elev: >-
+      Solen er varm og emitterer kortbølget stråling, mest synlig lys. Jorden og
+      atmosfæren er mye kaldere og emitterer langbølget stråling, altså infrarød
+      varmestråling. Jo varmere noe er, desto mer stråling emitterer det.
+    doeme: >-
+      Jordoverflaten på 288 K emitterer omtrent 390 W/m². Dobler du temperaturen i
+      kelvin, blir utstrålingen 16 ganger så stor.
+    misoppfatning: >-
+      Mange tror at bare varme ting stråler. Alt som har en temperatur over 0 K,
+      emitterer stråling, også is, skyer og du selv.
+    byggjer_paa: [elektromagnetisk-straling, temperatur-og-varme]
+
+  - id: innstraling-breddegrad
+    type: forklaring
+    nivaa: 1
+    namn: "Strålingsfordeling med breddegrad og årstid"
+    km: [km02]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Strålingsfordelingen skyldes at jorden er rund, og at jordaksen heller 23,4 grader.
+      Solarkonstanten 1361 W/m² blir 340 W/m² i snitt, fordi kuleflaten er fire ganger så stor som
+      skiven som fanger opp sollyset. Lav solvinkel sprer energien over et større areal og gir
+      lengre vei gjennom atmosfæren. Som årsmiddel ved toppen av atmosfæren får ekvator omtrent
+      415 W/m² og polene omtrent 175 W/m². Elever med 1T kjenner sinus fra før.
+    tekst_elev: >-
+      Nær ekvator treffer solstrålene nesten rett ovenfra. Lenger nord kommer de
+      på skrå, og den samme energien fordeles over et større areal. Årstidene
+      kommer av at jordaksen står på skrå.
+    doeme: >-
+      Bergen ligger nesten ved 60° N. Ved jevndøgn midt på dagen, og uten
+      atmosfæren, får hver kvadratmeter flat bakke 1361 W/m² ved ekvator, men bare
+      omtrent 680 W/m² i Bergen.
+    misoppfatning: >-
+      Mange tror at vi har sommer fordi jorden er nærmere solen. Jorden er
+      nærmest solen rundt 3. januar, midt i vinteren vår. Årstidene skyldes at
+      jordaksen står på skrå.
+    byggjer_paa: [kortbolget-langbolget]
+
+  - id: albedo
+    type: omgrep
+    nivaa: 1
+    namn: "Albedo"
+    km: [km02]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: ja}
+    tekst_laerar: >-
+      Albedo er andelen av innkommende solstråling som reflekteres, et tall mellom 0 og 1, og en
+      flate med albedo $\alpha$ absorberer andelen $1 - \alpha$. Jordens albedo er 0,30, og det
+      meste kommer fra skyer og aerosoler, ikke fra bakken. Med 340 W/m² inn gir det omtrent 240
+      W/m² absorbert og 100 W/m² reflektert. Endret albedo er grunnlaget for is-albedo-
+      tilbakekoblingen.
+    tekst_elev: >-
+      Albedo sier hvor stor del av sollyset en flate reflekterer. Nysnø
+      reflekterer nesten alt, mens hav og skog tar opp det meste. Jorden som
+      helhet reflekterer omtrent 30 % av sollyset.
+    doeme: >-
+      Nysnø har albedo omtrent 0,9, havis 0,5 til 0,7, skog 0,10 til 0,15 og hav
+      med høy sol bare 0,06.
+    misoppfatning: >-
+      Mange tror at albedoen alltid synker når permafrost tiner. Permafrosten
+      ligger under bakken, så det er snøen og vegetasjonen på overflaten som
+      bestemmer albedoen.
+    byggjer_paa: [kortbolget-langbolget]
+
+  - id: stralingsbalanse
+    type: omgrep
+    nivaa: 1
+    namn: "Strålingsbalanse"
+    km: [km02]
+    kjerneelement: [jordsystemer, modellering]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: ja}
+    tekst_laerar: >-
+      Strålingsbalanse betyr at jorden som helhet over tid, for eksempel et år, tar opp like mye
+      solstråling (omtrent 240 W/m²) som den emitterer som langbølget stråling. Energibalanse
+      brukes når latent og følbar varme også er med, som ved bakken. Tropene har
+      strålingsoverskudd og polområdene underskudd, med grense ved omtrent 37° N og S, så
+      atmosfæren og havet må frakte energi mot polene. Det driver den globale sirkulasjonen.
+    tekst_elev: >-
+      Jorden tar opp omtrent like mye energi fra solen som den emitterer til
+      verdensrommet. Men tropene tar opp mer enn de emitterer, og polene mindre.
+      Vind og havstrømmer frakter energien mot polene.
+    doeme: >-
+      Jorden tar opp omtrent 240 W/m² solstråling og emitterer 239 W/m² langbølget
+      stråling. Ubalansen var 0,79 W/m² i perioden 2006 til 2018, og omtrent 91 %
+      av den ekstra energien går til å varme opp havet.
+    misoppfatning: >-
+      Mange tror at strålingsbalanse betyr at alle steder tar opp like mye som de
+      emitterer. Balansen gjelder hele jorden over et år. Tromsø har
+      strålingsunderskudd og får energi fra sør med luft og hav.
+    byggjer_paa: [albedo, kortbolget-langbolget, innstraling-breddegrad, prosent-standardform-enheter]
+
+  - id: drivhuseffekten
+    type: forklaring
+    nivaa: 1
+    namn: "Drivhuseffekten og jordens energibudsjett"
+    km: [km02, km06]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: ja}
+    tekst_laerar: >-
+      Atmosfæren slipper gjennom det meste av solstrålingen, men drivhusgassene absorberer
+      langbølget stråling og emitterer i alle retninger, også mot bakken. Uten drivhuseffekt ville
+      jorden hatt 255 K (omtrent minus 18 °C) i snitt, mot 288 K (omtrent 15 °C) i dag. Bakken får
+      342 W/m² fra atmosfæren og bare 160 W/m² fra solen. Eleven skal forklare kjeden med fem ledd
+      med verbene absorberer og emitterer.
+    tekst_elev: >-
+      Drivhusgassene absorberer varmestrålingen fra bakken og emitterer ny
+      stråling i alle retninger, også ned mot bakken. Uten drivhuseffekten ville
+      jorden i snitt hatt omtrent minus 18 °C i stedet for 15 °C.
+    doeme: >-
+      Bakken absorberer 160 W/m² fra solen, men 342 W/m² fra atmosfæren.
+      Atmosfæren gir altså bakken mer energi enn solen, og bakken blir varm nok
+      til å emittere 398 W/m².
+    misoppfatning: >-
+      Mange tror at drivhusgassene sender varmen tilbake som et speil eller
+      holder på den som et lokk. Gassene absorberer den langbølgete strålingen og
+      emitterer ny stråling i alle retninger. Strålingen mot bakken er emisjon,
+      ikke refleksjon.
+    byggjer_paa: [stralingsbalanse]
+    forvekslast_med: [albedo]
+
+  - id: stralingspadriv
+    type: omgrep
+    nivaa: 1
+    namn: "Strålingspådriv"
+    km: [km02, km06]
+    kjerneelement: [jordsystemer, mennesket]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Et strålingspådriv er en endring i strålingsbalansen som skyldes noe utenfor klimasystemets
+      egne tilbakekoblinger, målt i W/m². Positivt pådriv gir oppvarming og negativt avkjøling.
+      Naturlige pådriv er solen, vulkaner og jordbanen. Det menneskeskapte pådrivet 1750 til 2019
+      har beste estimat 2,72 W/m², der CO₂ gir 2,16 og aerosoler omtrent minus 1,1 W/m². Vanndamp
+      er en tilbakekobling, ikke et pådriv.
+    tekst_elev: >-
+      Et strålingspådriv forskyver strålingsbalansen, for eksempel mer CO₂ eller
+      et vulkanutbrudd. Da tar jorden opp mer eller mindre energi enn den
+      emitterer, og temperaturen endrer seg til jorden finner en ny balanse.
+    doeme: >-
+      En solflekksyklus endrer solarkonstanten med omtrent 0,1 %, og det gir et
+      pådriv på omtrent 0,2 W/m². Det menneskeskapte pådrivet er 2,72 W/m², mer
+      enn ti ganger så mye.
+    misoppfatning: >-
+      Mange tror at vanndamp er et pådriv, eller at CO₂ betyr lite fordi vanndamp
+      gir mest drivhuseffekt. Vanndamp blir i luften i omtrent ti dager, og
+      mengden styres av temperaturen, så den forsterker oppvarmingen som en
+      tilbakekobling. Ekstra CO₂ blir værende i hundrevis av år og er et pådriv.
+    byggjer_paa: [stralingsbalanse, drivhuseffekten]
+    forvekslast_med: [tilbakekobling]
+
+  # ---- Trykk, tetthet og jordrotasjon ----
+
+  - id: tetthet-luft-sjovann
+    type: omgrep
+    nivaa: 1
+    namn: "Tetthet i luft og sjøvann"
+    km: [km03]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Tetthet er masse per volum, i kg/m³. Luftens tetthet avhenger av trykk, temperatur og
+      fuktighet, og sjøvannets av temperatur, salinitet og trykk. Eleven skal forklare at varm
+      luft stiger fordi luften rundt har høyere tetthet, og lese av tettheten til sjøvann i et
+      T-S-diagram med isopyknaler. Sjøvann får høyere tetthet helt ned til frysepunktet, så i
+      kaldt vann styrer saliniteten ofte lagdelingen.
+    tekst_elev: >-
+      Tetthet er masse per volum. Varm luft og ferskt vann har lavere tetthet og legger seg over
+      kald luft og salt vann. I et T-S-diagram finner du tettheten til sjøvann fra temperaturen og
+      saliniteten.
+    doeme: >-
+      Ved samme trykk har luft på 30 °C bare $273/303 \approx 0{,}90$ av tettheten til luft på 0 °C.
+      Den varme luften er altså omtrent 10 % lettere og blir presset opp av den kalde luften rundt.
+    misoppfatning: >-
+      Mange tror at varm luft stiger fordi varme stiger. Det er luften rundt, som har høyere tetthet,
+      som presser den lette luften opp, slik vann presser en badeball opp.
+    byggjer_paa: [tetthet-og-oppdrift, temperatur-og-varme, proporsjonalitet-funksjoner]
+
+  - id: lufttrykk
+    type: omgrep
+    nivaa: 1
+    namn: "Lufttrykk, høytrykk og lavtrykk"
+    km: [km03]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: delvis, VG1-GFG1: delvis, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Lufttrykket er vekten av luftsøylen over hver kvadratmeter, omtrent 1013 hPa ved havnivå, og
+      det avtar raskt med høyden. Høytrykk og lavtrykk er sammenligninger med omgivelsene i samme
+      høyde. Eleven skal forklare med luftsøyler hvordan ulik oppvarming gir trykkforskjeller.
+      Kald luft blir mer kompakt, luft strømmer inn i høyden, og det blir høytrykk ved bakken,
+      mens varm luft gir lavtrykk.
+    tekst_elev: >-
+      Lufttrykket er vekten av all luften over deg. Ved havet er det omtrent 1013 hPa, og det blir
+      lavere jo høyere opp du kommer. Et høytrykk har høyere trykk enn områdene rundt, og et lavtrykk
+      har lavere.
+    doeme: >-
+      Norgesrekordene er 1061 hPa på Dalen i Telemark og 938 hPa på Skudenes, begge i 1907. I
+      omtrent 5,5 km høyde er trykket bare halvparten av trykket ved havnivå.
+    misoppfatning: >-
+      Mange tror at et høytrykk er et bestemt høyt tall. Det er sammenligningen med omgivelsene som
+      teller, så et høytrykk kan ha 1005 hPa i sentrum hvis trykket rundt er enda lavere.
+    byggjer_paa: [tetthet-luft-sjovann]
+
+  - id: trykkgradientkraft
+    type: omgrep
+    nivaa: 2
+    namn: "Trykkgradientkraften"
+    km: [km03]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: delvis}
+    tekst_laerar: >-
+      Trykkgradientkraften virker vinkelrett på isobarene, fra høyt mot lavt trykk, og er sterkest
+      der isobarene ligger tettest. Den virker også i havet, der en hellende havoverflate eller
+      ulik tetthet gir trykkforskjeller. Eleven skal tegne retningen på kraften på et værkart og
+      forklare hvorfor tette isobarer gir sterk vind.
+    tekst_elev: >-
+      Luften presses fra høyt mot lavt trykk, slik vann renner nedover en bakke. Kraften står
+      vinkelrett på isobarene og er sterkest der de ligger tett. Tette isobarer betyr sterk vind.
+    doeme: >-
+      På norske værkart tegnes isobarene for hver 5. hPa. Ligger to isobarer 200 km fra hverandre,
+      endrer trykket seg med 500 Pa over 200 000 m, altså 0,0025 Pa per meter. Halveres avstanden,
+      dobles kraften.
+    misoppfatning: >-
+      Mange tror at et høyt trykk i seg selv gir sterk vind. Det er hvor raskt trykket endrer seg
+      med avstanden, altså hvor tett isobarene ligger, som avgjør hvor sterk kraften blir.
+    byggjer_paa: [lufttrykk, kraft-og-bevegelse]
+
+  - id: corioliseffekten
+    type: omgrep
+    nivaa: 1
+    namn: "Corioliseffekten"
+    km: [km03]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Sett fra den roterende jorden bøyes bevegelser over lange avstander av, mot høyre på den
+      nordlige halvkulen og mot venstre på den sørlige. Corioliskraften er en fiktiv kraft
+      vinkelrett på bevegelsen. Den øker med farten og med breddegraden, $f = 2\Omega
+      \sin\varphi$, og er null ved ekvator. Eleven skal bruke reglene for retning og forklare
+      hvorfor effekten bare merkes for bevegelser som varer i mange timer. Elever med 1T kjenner
+      sinus fra før.
+    tekst_elev: >-
+      Jorden roterer under alt som beveger seg. Sett fra bakken bøyes vind og havstrømmer derfor av,
+      mot høyre på den nordlige halvkulen og mot venstre på den sørlige. Avbøyningen er sterkest ved
+      polene og null ved ekvator.
+    doeme: >-
+      Det blåser 10 m/s over Bergen ved 60° N, der $f = 1{,}26 \cdot 10^{-4}$ per sekund.
+      Corioliskraften per kilogram luft blir $1{,}26 \cdot 10^{-3}\ \text{m/s}^2$, omtrent en
+      titusendel av tyngdeakselerasjonen. Den er liten, men etter noen timer har den bøyd vinden
+      kraftig av.
+    misoppfatning: >-
+      Mange tror at vannet i vasken virvler motsatt vei i Australia på grunn av corioliseffekten.
+      Vannet i en vask beveger seg for sakte og i for kort tid til at jordrotasjonen merkes. Det er
+      måten kummen ble fylt på som avgjør.
+    byggjer_paa: [kraft-og-bevegelse]
+
+  - id: geostrofisk-balanse
+    type: forklaring
+    nivaa: 1
+    namn: "Geostrofisk vind og strøm, og friksjonen ved bakken"
+    km: [km03]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Når trykkgradientkraften og corioliskraften er like store og motsatt rettet, går vinden
+      langs isobarene, med lavt trykk til venstre på den nordlige halvkulen. I havet gir den samme
+      balansen geostrofisk strøm langs linjer med lik høyde på havoverflaten. Nær bakken bremser
+      friksjonen vinden, corioliskraften blir svakere, og vinden krysser isobarene inn mot
+      lavtrykket, 0 til 20 grader over hav og 20 til 40 grader over land.
+    tekst_elev: >-
+      Høyt oppe blåser vinden langs isobarene, fordi trykkgradientkraften og corioliskraften holder
+      hverandre i balanse. Nær bakken bremser friksjonen vinden, så den går på skrå inn mot
+      lavtrykket. Store havstrømmer kan være i den samme balansen.
+    doeme: >-
+      Den norske kyststrømmen er en geostrofisk strøm. Det lette kystvannet gjør at havoverflaten
+      står litt høyere nær land, og strømmen går nordover langs kysten med land på høyre side.
+    misoppfatning: >-
+      Mange tror at vinden blåser rett fra høytrykket inn i lavtrykket. Da ville et lavtrykk blitt
+      fylt opp på noen timer. Corioliskraften bøyer vinden av til den går langs isobarene, og bare
+      friksjonen nær bakken gir litt vind inn mot sentrum.
+    byggjer_paa: [trykkgradientkraft, corioliseffekten]
+
+  - id: ekmantransport
+    type: forklaring
+    nivaa: 2
+    namn: "Ekmantransport"
+    km: [km03]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Vinden drar i overflaten, og corioliseffekten bøyer hvert lag litt mer av, slik at strømmen
+      danner ekmanspiralen nedover i ekmanlaget, typisk 10 til 50 m tykt. Overflatestrømmen går i
+      teorien 45 grader til høyre for vinden, mens den samlede ekmantransporten går 90 grader til
+      høyre på den nordlige halvkulen og 90 grader til venstre på den sørlige. Eleven skal skille
+      de to retningene og bruke regelen.
+    tekst_elev: >-
+      Når vinden blåser over havet, bøyes vannet av fordi jorden roterer. Til sammen flyttes vannet
+      90 grader til høyre for vinden på den nordlige halvkulen og 90 grader til venstre på den
+      sørlige.
+    doeme: >-
+      Fridtjof Nansen så at isen i Polhavet drev 20 til 40 grader til høyre for vindretningen. Den
+      svenske fysikeren Vagn Walfrid Ekman forklarte observasjonen med jordrotasjonen.
+    misoppfatning: >-
+      Mange tror at havvannet går samme vei som vinden. Andre blander overflatestrømmen, som går
+      omtrent 45 grader til høyre for vinden, med den samlede transporten, som går 90 grader til
+      høyre på den nordlige halvkulen.
+    byggjer_paa: [corioliseffekten]
+
+  - id: oppvelling
+    type: forklaring
+    nivaa: 1
+    namn: "Divergens, konvergens og oppvelling"
+    km: [km03, km01]
+    kjerneelement: [jordsystemer]
+    verbnivaa: forklare
+    forkjennskap: {VG1: nei, VG1-GFG1: nei, VG1-FYS1: nei}
+    tekst_laerar: >-
+      Divergens er at vann eller luft strømmer bort fra et område, så nytt vann eller ny luft må
+      komme ovenfra eller nedenfra. Konvergens er at det strømmer sammen og må presses opp eller
+      ned. I havet gir divergens i overflaten oppvelling av kaldt og næringsrikt vann, og
+      konvergens gir nedvelling. Oppvelling skjer langs kyster når vinden blåser langs land, og
+      langs ekvator, der passatvindene gir ekmantransport bort fra ekvator på begge sider. Den er
+      langsom, omtrent 10 m per dag, men gir høy primærproduksjon.
+    tekst_elev: >-
+      Når overflatevannet strømmer fra hverandre, kalles det divergens, og kaldt vann stiger opp fra
+      dypet. Når vannet strømmer sammen, kalles det konvergens, og vannet presses ned. Vannet fra
+      dypet er rikt på næringsstoffer og gir et rikt liv i havet.
+    doeme: >-
+      Langs vestkysten av kontinentene på lave breddegrader blåser vinden ofte mot ekvator, og det
+      gir oppvelling utenfor Peru, California, Namibia og Marokko. Også på norskekysten kan det bli
+      oppvelling når det blåser sterk nordavind over lang tid.
+    misoppfatning: >-
+      Mange tror at vann som strømmer bort, alltid erstattes nedenfra. Der det er mulig, kommer annet
+      overflatevann inn fra sidene. Oppvelling krever en kyst som ligger i veien, eller at
+      overflatevannet strømmer fra hverandre.
+    byggjer_paa: [ekmantransport]
