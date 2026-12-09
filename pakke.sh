@@ -1,5 +1,5 @@
 #!/bin/bash
-# Bygger fagkartet og lager zip-fila som Elisabeth laster opp til fagkart.pgelisa.no hos one.com.
+# Bygger fagkartet til fagkart.pgelisa.no hos one.com: mappen dist/publiser/, som Elisabeth laster opp, og en zip-fil med det samme.
 # Oppskriften står i docs/opplasting-one-com.md.
 #
 # Bruk:
@@ -55,9 +55,13 @@ fil="pakker/fagkart-$versjon-$(date +%Y-%m-%d).zip"
 rm -f "$fil"
 (cd dist/publiser && zip -qr "../../$fil" . -x 'innspel/*')
 echo
-echo "Ferdig: $fil (versjon $versjon, bygd fra $gren $commit)"
-echo "Innhold:"
-unzip -Z1 "$fil" | sed 's/^/  /'
+echo "Ferdig: versjon $versjon, bygd fra $gren $commit."
+echo
+echo "Last opp innholdet i mappen dist/publiser/ til rotmappen for fagkart.pgelisa.no:"
+(cd dist/publiser && ls -1p | sed 's/^/  /')
+echo "Zip-fila med det samme innholdet: $fil"
+# On a Mac, open the folder in Finder, so the files can be dragged straight into the file manager at one.com
+if [ -z "$test_modus" ] && command -v open >/dev/null 2>&1 && [ "$(uname)" = "Darwin" ]; then open dist/publiser; fi
 
 # Det bygde kartet i dist/ ligger i git. Er det endret, må det committes også.
 if [ -n "$(git status --porcelain -- dist)" ]; then
